@@ -56,7 +56,7 @@ export default function QuickPicks({ slug }: { slug: string }) {
                   rel="nofollow sponsored noopener"
                   className="inline-block mt-4 rounded border border-gray-700 px-3 py-2 text-[10px] font-black uppercase tracking-widest text-gray-200 hover:border-[#a3e635] hover:text-white transition-colors"
                 >
-                  Check current price at {offer.retailer} (paid link) →
+                  View at {offer.retailer} (paid link) →
                 </a>
               )}
             </div>

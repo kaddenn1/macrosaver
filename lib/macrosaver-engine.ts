@@ -32,20 +32,29 @@ export function extractFlavor(name: string): string | null {
   return looksLikeDosage || looksLikeCount ? null : normalized;
 }
 
+/**
+ * Identifies the product a listing belongs to, ignoring flavor and size, so rankings and
+ * picks can show one entry instead of every flavor ("Brand Line, Flavor (size)").
+ */
+export function getProductFamilyKey(product: Product): string {
+  const family = product.name.split(/\s[-–—]\s|,|\s\(/)[0].trim();
+  return `${product.brand}|${family}`.toLowerCase();
+}
+
 /** Consumables are the only products for which serving and nutrition value math applies. */
 export function supportsServingMetrics(product: Product): boolean {
   return (product.kind ?? "consumable") === "consumable";
 }
 
 /**
- * Parses the labeled gram weight out of a servingSize string like "1 scoop (26g)"
- * or "2 scoops (42g)". Returns null when no parenthesized gram figure is present
+ * Parses the labeled gram weight out of a servingSize string like "1 scoop (26g)",
+ * "2 scoops (42g)" or "25 g (about 1 scoop)". Returns null when no gram weight is present
  * (e.g. "1 stick pack", "1 bottle (16.9 fl oz)") rather than guessing one.
  */
 export function getServingSizeGrams(product: Product): number | null {
   if (!supportsServingMetrics(product) || !product.nutrition.servingSize) return null;
 
-  const match = product.nutrition.servingSize.match(/\((\d+(?:\.\d+)?)\s*g\)/i);
+  const match = product.nutrition.servingSize.match(/(?:^|\()\s*(\d+(?:\.\d+)?)\s*g\b/i);
   if (!match) return null;
 
   const grams = parseFloat(match[1]);

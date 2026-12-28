@@ -9,8 +9,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "MacroSaver | Performance Nutrition Value Comparisons",
-  description: "Compare nutrition, ingredients, and serving value for fitness supplements, clear whey isolates, and workout gear, then calculate value at the price you find.",
+  title: "MacroSaver | Performance Nutrition Comparisons",
+  description: "Compare nutrition, ingredients, and serving sizes for fitness supplements, clear whey isolates, and workout gear.",
   alternates: { canonical: SITE_URL },
   verification: {
     google: "HVBqnvFCZN2ebssSR01qGiPu9iollfp8N_1zlEQk9OI",

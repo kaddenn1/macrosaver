@@ -197,8 +197,8 @@ export default function CompareTable() {
 
       {comparesDifferentCategories && (
         <p className="mb-4 rounded-lg border border-amber-400/25 bg-amber-400/5 p-3 text-xs leading-relaxed text-gray-300">
-          These products use different serving definitions. Compare package price and label values
-          carefully; a lower cost per serving is not automatically a like-for-like value advantage.
+          These products use different serving definitions. Compare label values
+          carefully, because one serving of each may not be a like-for-like match.
           Lowest/highest highlights are disabled for mixed-category comparisons.
         </p>
       )}
@@ -210,7 +210,7 @@ export default function CompareTable() {
             style={{ borderSpacing: "1px" }}
           >
             <caption className="sr-only">
-              Side-by-side price, serving value, and nutrition comparison
+              Side-by-side nutrition comparison
             </caption>
             <thead>
               <tr>
@@ -264,7 +264,7 @@ export default function CompareTable() {
                     aria-label={`View ${p.name} at ${bestOffer.retailer} (opens in a new tab, paid link)`}
                     className={`mt-auto inline-flex min-h-11 w-full items-center justify-center rounded py-2 text-[10px] font-black uppercase tracking-widest text-black transition-transform hover:scale-[1.02] ${theme.bg} ${theme.hoverBg}`}
                   >
-                    View offer (paid link) →
+                    View at {bestOffer.retailer} (paid link) →
                   </a>
                 )}
               </th>

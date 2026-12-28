@@ -16,7 +16,7 @@ export const QUICK_PICKS: Record<string, QuickPick[]> = {
       productId: "10",
       bestFor: "First-time buyers who want a standard 2 lb tub of a widely sold whey.",
       standsOut:
-        "Ties for the top protein concentration in this ranking: 24g of protein in a 30g scoop (0.80 g per g of serving) for 120 calories.",
+        "24g of protein in a 31g scoop (0.77 g per g of serving) for 120 calories.",
       tradeOff:
         "It is a traditional whey, not a clear isolate, so it carries 5.0 calories per gram of protein versus 4.0 for the Myprotein clear isolate below.",
     },
@@ -24,9 +24,9 @@ export const QUICK_PICKS: Record<string, QuickPick[]> = {
       productId: "176",
       bestFor: "Shoppers who want the fewest calories per gram of protein.",
       standsOut:
-        "Also 0.80 g protein per g of serving, with 20g of protein for 80 calories (4.0 calories per gram of protein).",
+        "The highest concentration in this ranking at 0.83 g protein per g of serving, with 20g of protein for 80 calories (4.0 calories per gram of protein).",
       tradeOff:
-        "The 25g scoop delivers 20g of protein, 4g less than a Gold Standard scoop, and clear isolates are built to drink like juice rather than a thick shake.",
+        "The 24g scoop delivers 20g of protein, 4g less than a Gold Standard scoop, and clear isolates are built to drink like juice rather than a thick shake.",
     },
     {
       productId: "1",
@@ -42,7 +42,7 @@ export const QUICK_PICKS: Record<string, QuickPick[]> = {
       productId: "10",
       bestFor: "A fast-digesting whey for general daily protein.",
       standsOut:
-        "Gold Standard Double Rich Chocolate has the highest concentration in this comparison: 0.80 g protein per g of serving, 24g in one 30g scoop.",
+        "Gold Standard Double Rich Chocolate has the highest concentration in this comparison: 0.77 g protein per g of serving, 24g in one 31g scoop.",
       tradeOff:
         "Concentration varies by flavor. The Extreme Milk Chocolate and Strawberry versions are 0.75 and Cookies & Cream is 0.73, so check the exact flavor you are buying.",
     },
@@ -58,10 +58,10 @@ export const QUICK_PICKS: Record<string, QuickPick[]> = {
   "creatine-serving-size": [
     {
       productId: "92",
-      bestFor: "Shoppers who want a flavored creatine with the smallest scoop in this ranking.",
+      bestFor: "Shoppers who want a flavored creatine powder.",
       standsOut: "5g of creatine in a 7g scoop for 5 calories, with 60 servings per container.",
       tradeOff:
-        "Flavored, so about 2g of each scoop is something other than creatine. If you want an unflavored product, look at the creatine category instead.",
+        "Flavored, so about 2g of each scoop is something other than creatine. For nothing but creatine, choose an unflavored powder with a 5g scoop.",
     },
     {
       productId: "273",

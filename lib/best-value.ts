@@ -2,6 +2,7 @@ import type { Product, SupplementCategory } from "@/data/types";
 import { products } from "@/data/products";
 import {
   getCaloriesPerGramProtein,
+  getProductFamilyKey,
   getProteinConcentration,
   getServingSizeGrams,
   hasAvailableOffer,
@@ -75,9 +76,9 @@ export const BEST_VALUE_ARTICLES: BestValueArticle[] = [
     slug: "highest-protein-concentration",
     title: "Highest Protein Concentration: Ranked",
     metaDescription:
-      "Every protein powder in our catalog ranked from highest to lowest protein concentration — grams of protein per gram of serving, with no price data involved.",
+      "Every protein powder in our catalog ranked from highest to lowest protein concentration — grams of protein per gram of serving.",
     intro:
-      "This is the full ranking: every protein powder in our catalog, sorted purely by protein concentration — grams of protein per gram of serving. It's a nutrition-density metric, not a price comparison, so you can see exactly how a specific product's formula stacks up against everything else we track.",
+      "This is the full ranking: every protein powder in our catalog, sorted purely by protein concentration — grams of protein per gram of serving. It's a nutrition-density metric, so you can see exactly how a specific product's formula stacks up against everything else we track.",
     category: "protein",
     powderOnly: true,
     sortBy: "proteinConcentration",
@@ -88,11 +89,11 @@ export const BEST_VALUE_ARTICLES: BestValueArticle[] = [
   },
   {
     slug: "best-value-clear-protein-powder",
-    title: "Best-Value Clear Protein Powder",
+    title: "Best Clear Protein Powder",
     metaDescription:
       "Clear whey protein isolate products in our catalog, ranked by protein concentration, for anyone who wants a juice-like protein drink instead of a milky shake.",
     intro:
-      "Clear whey isolate is still a small category in our catalog — this list is limited to products explicitly labeled \"clear\" in their own name, so it may only show a couple of results today. They're ranked by protein concentration (grams of protein per gram of serving), same as our other protein rankings.",
+      "This list is limited to products explicitly labeled \"clear\" in their own name. They're ranked by protein concentration (grams of protein per gram of serving), same as our other protein rankings.",
     category: "protein",
     filter: (product) => /clear/i.test(product.name),
     powderOnly: true,
@@ -104,7 +105,7 @@ export const BEST_VALUE_ARTICLES: BestValueArticle[] = [
   },
   {
     slug: "best-value-protein-powder-bariatric",
-    title: "Best-Value Protein Powder for Bariatric Patients",
+    title: "Best Protein Powder for Bariatric Patients",
     metaDescription:
       "Protein products in our bariatric category, ranked by protein concentration, for post-op shoppers prioritizing protein first in small portions.",
     intro:
@@ -136,9 +137,9 @@ export const BEST_VALUE_ARTICLES: BestValueArticle[] = [
     slug: "creatine-serving-size",
     title: "Creatine Monohydrate by Serving Size: Ranked",
     metaDescription:
-      "Every creatine monohydrate product in our catalog, ranked by labeled serving size — powder tubs and capsules alike, smallest dose first.",
+      "Creatine monohydrate powders in our catalog, ranked by labeled scoop size, smallest first.",
     intro:
-      "Creatine monohydrate is close to a commodity — a 5g dose is a 5g dose regardless of brand. This list ranks every creatine product we track by labeled grams per serving, smallest first, covering different sizes and flavors of the same formula as well as capsule versions.",
+      "Creatine monohydrate is close to a commodity — a 5g dose is a 5g dose regardless of brand. This list ranks the creatine powders we track by labeled scoop size, smallest first. A bigger scoop usually means more flavoring, not more creatine.",
     category: "creatine",
     sortBy: "servingSizeGrams",
     sortDirection: "asc",
@@ -181,5 +182,15 @@ export function getRankedProducts(article: BestValueArticle): RankedProduct[] {
     article.sortDirection === "desc" ? b.metricValue - a.metricValue : a.metricValue - b.metricValue
   );
 
-  return ranked.slice(0, article.limit);
+  // Flavors and sizes with identical numbers share one row, so a brand with many flavors
+  // can't push every other product out of the list.
+  const seen = new Set<string>();
+  const grouped = ranked.filter(({ product, metricValue }) => {
+    const key = `${getProductFamilyKey(product)}|${metricValue}`;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+
+  return grouped.slice(0, article.limit);
 }

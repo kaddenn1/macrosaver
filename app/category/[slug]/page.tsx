@@ -33,7 +33,7 @@ export async function generateMetadata({
   if (!CATEGORY_SLUGS.includes(slug)) return {};
   const displayTitle = CATEGORY_TITLES[slug];
 
-  const title = `${displayTitle} Nutrition & Value Comparison`;
+  const title = `${displayTitle} Nutrition Comparison`;
   const description = `Compare ${displayTitle.toLowerCase()} products by protein density, ingredients, and dietary fit on MacroSaver.`;
 
   return {

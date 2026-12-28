@@ -22,7 +22,7 @@ export const PRODUCT_OVERVIEWS: ProductOverview[] = [
     pros: [
       "24g protein per scoop at a moderate 120 calories",
       "Low sugar (1g) and low fat (1.5g) per serving",
-      "0.80g of protein per gram of serving, tied for the top concentration in our whey ranking",
+      "0.77g of protein per gram of serving",
     ],
     cons: [
       "5 lb is a bigger commitment than 2 lb if you haven't tried the flavor first",
@@ -36,9 +36,9 @@ export const PRODUCT_OVERVIEWS: ProductOverview[] = [
       "The 2 lb Double Rich Chocolate tub uses the same whey isolate, concentrate, and peptide blend as the larger Gold Standard sizes, packaged as 29 servings.",
     bestFor: "First-time Gold Standard buyers who want to try a standard-size tub before committing to the 5 lb version.",
     pros: [
-      "24g protein in a 30g scoop for 120 calories",
+      "24g protein in a 31g scoop for 120 calories",
       "Only 1g sugar and 3g carbs per serving",
-      "0.80g of protein per gram of serving, tied for the top concentration in our whey ranking",
+      "0.77g of protein per gram of serving",
     ],
     cons: [
       "The 29-serving container needs replacing sooner than the 5 lb version",
@@ -53,12 +53,12 @@ export const PRODUCT_OVERVIEWS: ProductOverview[] = [
     bestFor: "Shoppers who want a clear, fruit-flavored alternative to traditional chocolate or vanilla whey shakes.",
     pros: [
       "20g protein for 80 calories per serving",
-      "0.80g of protein per gram of serving with 0g listed sugar",
+      "0.83g of protein per gram of serving with 0g listed sugar",
       "Juice-style format offers a different drinking experience from traditional whey",
     ],
     cons: [
       "One serving supplies 4g less protein than Gold Standard's 24g scoop",
-      "Carbs, fat, and sodium were not independently verified from this product's label",
+      "Sweetened with sucralose and acesulfame potassium",
     ],
     relatedBestValueSlug: "best-value-clear-protein-powder",
   },
@@ -68,9 +68,9 @@ export const PRODUCT_OVERVIEWS: ProductOverview[] = [
       "This is the 148-serving, 10 lb Double Rich Chocolate version of Optimum Nutrition's Gold Standard whey blend. Its per-serving label matches the smaller tubs in the same product line.",
     bestFor: "Frequent whey users who already know they like this flavor and can use a 148-serving package.",
     pros: [
-      "24g protein in a 30g scoop for 120 calories",
+      "24g protein in a 31g scoop for 120 calories",
       "Only 1g sugar and 3g carbs per serving",
-      "0.80g of protein per gram of serving, tied for the top concentration in our whey ranking",
+      "0.77g of protein per gram of serving",
     ],
     cons: [
       "A 148-serving package is a substantial commitment to one flavor",

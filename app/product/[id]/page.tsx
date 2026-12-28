@@ -23,7 +23,6 @@ import ProductReviews from "@/components/ProductReviews";
 import CompareButton from "@/components/CompareButton";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ProductVariantSelector from "@/components/ProductVariantSelector";
-import ValueCalculator from "@/components/ValueCalculator";
 import { getGuideByCategory } from "@/lib/guides";
 import { RECIPES } from "@/lib/recipes";
 import { getProductLine } from "@/lib/product-lines";
@@ -73,12 +72,12 @@ export async function generateMetadata({
   const servingMetricsApply = supportsServingMetrics(product);
   const categoryTitle = CATEGORY_TITLES[product.category] || product.category;
 
-  const title = `${product.name} | ${product.brand} Nutrition & Value`;
+  const title = `${product.name} | ${product.brand} Nutrition Facts`;
   const proteinText =
     servingMetricsApply && product.nutrition.proteinGrams > 0
       ? `${product.nutrition.proteinGrams}g protein per serving`
       : `${categoryTitle} details`;
-  const description = `${product.brand} ${product.name}: ${proteinText}, serving size, and full nutrition facts on ${SITE_NAME}. Enter the price you see to calculate cost per serving and value.`;
+  const description = `${product.brand} ${product.name}: ${proteinText}, serving size, and full nutrition facts on ${SITE_NAME}.`;
 
   // Flavor/size variants of the same line canonicalize to one primary variant,
   // so Google consolidates ranking signal instead of treating near-duplicate
@@ -259,7 +258,7 @@ export default async function ProductPage({
                     rel="nofollow sponsored noopener"
                     className={`mt-4 inline-flex items-center rounded px-4 py-2 text-[10px] font-black uppercase tracking-widest text-black transition-transform hover:scale-[1.02] ${theme.bg} ${theme.hoverBg}`}
                   >
-                    Check current price at {availableOffers[0].retailer} (paid link) →
+                    View at {availableOffers[0].retailer} (paid link) →
                   </a>
                 )}
               </section>
@@ -306,7 +305,7 @@ export default async function ProductPage({
               </div>
             )}
 
-            {/* Nutrition value metrics grid */}
+            {/* Nutrition metrics grid */}
             <div
               className={`grid ${
                 hasProtein ? "grid-cols-2 sm:grid-cols-3" : "grid-cols-1"
@@ -449,20 +448,18 @@ export default async function ProductPage({
               </div>
             )}
 
-            <ValueCalculator product={product} />
-
             {/* Offers */}
             <div className="mb-6">
               {availableOffers.length === 0 ? (
                 <div className="flex flex-col items-center gap-3 py-6 text-center border-2 border-dashed border-gray-800 rounded-xl">
-                  <p className="text-sm text-gray-400">No current offers to compare.</p>
+                  <p className="text-sm text-gray-400">No retailer link for this product yet.</p>
                   <a
                     href={amazonSearchUrl(`${product.brand} ${product.name}`)}
                     target="_blank"
                     rel="nofollow noopener"
                     className={`px-4 py-2 rounded text-xs font-black uppercase tracking-widest text-black transition-transform hover:scale-[1.02] ${theme.bg} ${theme.hoverBg}`}
                   >
-                    Check current price on Amazon →
+                    Search on Amazon →
                   </a>
                 </div>
               ) : (
@@ -481,7 +478,7 @@ export default async function ProductPage({
                         className="flex items-center justify-between gap-3 px-4 py-3 rounded-lg border border-gray-800 bg-[#0d0d0d] hover:border-gray-600 transition-colors"
                       >
                         <span className="text-sm font-bold text-white">
-                          Check current price at {offer.retailer}
+                          {offer.retailer}
                           <span className="ml-2 text-[10px] font-normal uppercase tracking-widest text-gray-500">
                             (paid link)
                           </span>
@@ -489,7 +486,7 @@ export default async function ProductPage({
                         <span
                           className={`shrink-0 text-[10px] font-black uppercase tracking-widest text-black px-3 py-1.5 rounded transition-transform hover:scale-[1.02] ${theme.bg} ${theme.hoverBg}`}
                         >
-                          Check Price →
+                          View →
                         </span>
                       </a>
                     ))}
@@ -500,14 +497,12 @@ export default async function ProductPage({
 
             <p className="text-[11px] text-gray-400 leading-relaxed">
               {AMAZON_ASSOCIATE_ACTIVE && "As an Amazon Associate I earn from qualifying purchases. "}
-              MacroSaver may earn a commission from retailer links on this page at no added cost to
-              you. MacroSaver does not store or display retailer prices — our rankings are based on
-              nutrition data (protein concentration and calories per gram of protein), and the value
-              calculator above runs entirely on the price you type in, on the spot.
+              MacroSaver may earn a commission from retailer links on this page. Our rankings
+              are based on nutrition data (protein concentration and calories per gram of protein).
             </p>
 
             <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-gray-500">
-              <span>Always verify current price and availability with the retailer before buying.</span>
+              <span>Always check the label and availability with the retailer before buying.</span>
               <span aria-hidden="true">·</span>
               <Link href="/about#corrections" className="underline hover:text-gray-300">
                 Report a correction

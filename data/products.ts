@@ -259,7 +259,7 @@ export const products = [
       fatGrams: 1.5,
       sugarGrams: 1,
       sodiumMilligrams: 130,
-      servingSize: "1 scoop (30g)",
+      servingSize: "1 scoop (31g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B000QSNYGI?tag=macrosaver02-20", asin: "B000QSNYGI" },
@@ -279,7 +279,7 @@ export const products = [
       fatGrams: 1.5,
       sugarGrams: 1,
       sodiumMilligrams: 130,
-      servingSize: "1 scoop (30g)",
+      servingSize: "1 scoop (31g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B002DYIZH6?tag=macrosaver02-20", asin: "B002DYIZH6" },
@@ -500,7 +500,7 @@ export const products = [
       fatGrams: 0,
       sugarGrams: 0,
       sodiumMilligrams: 0,
-      servingSize: "5g",
+      servingSize: "1 scoop (5g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B00GL2HMES?tag=macrosaver02-20", asin: "B00GL2HMES" },
@@ -521,7 +521,7 @@ export const products = [
       fatGrams: 0,
       sugarGrams: 0,
       sodiumMilligrams: 0,
-      servingSize: "5g",
+      servingSize: "1 scoop (7g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B01M3SO70X?tag=macrosaver02-20", asin: "B01M3SO70X" },
@@ -542,7 +542,7 @@ export const products = [
       fatGrams: 0,
       sugarGrams: 0,
       sodiumMilligrams: 0,
-      servingSize: "5g",
+      servingSize: "1 scoop (7g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B01MA6LPQR?tag=macrosaver02-20", asin: "B01MA6LPQR" },
@@ -563,7 +563,7 @@ export const products = [
       fatGrams: 0,
       sugarGrams: 0,
       sodiumMilligrams: 0,
-      servingSize: "5g",
+      servingSize: "1 scoop (6g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0CDJ2XTQB?tag=macrosaver02-20", asin: "B0CDJ2XTQB" },
@@ -584,7 +584,7 @@ export const products = [
       fatGrams: 0,
       sugarGrams: 0,
       sodiumMilligrams: 0,
-      servingSize: "5g",
+      servingSize: "1 scoop (7g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0CDFDDRCF?tag=macrosaver02-20", asin: "B0CDFDDRCF" },
@@ -605,7 +605,7 @@ export const products = [
       fatGrams: 0,
       sugarGrams: 0,
       sodiumMilligrams: 0,
-      servingSize: "5g",
+      servingSize: "1 scoop (7g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0FWDBG1QC?tag=macrosaver02-20", asin: "B0FWDBG1QC" },
@@ -626,7 +626,7 @@ export const products = [
       fatGrams: 0,
       sugarGrams: 0,
       sodiumMilligrams: 0,
-      servingSize: "5g",
+      servingSize: "1 scoop (5g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B01EVVQX9U?tag=macrosaver02-20", asin: "B01EVVQX9U" },
@@ -647,7 +647,7 @@ export const products = [
       fatGrams: 0,
       sugarGrams: 0,
       sodiumMilligrams: 0,
-      servingSize: "5g",
+      servingSize: "1 scoop (7g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GGVW3BK2?tag=macrosaver02-20", asin: "B0GGVW3BK2" },
@@ -668,7 +668,7 @@ export const products = [
       fatGrams: 0,
       sugarGrams: 0,
       sodiumMilligrams: 0,
-      servingSize: "5g",
+      servingSize: "1 scoop (7g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GGVC2PHT?tag=macrosaver02-20", asin: "B0GGVC2PHT" },
@@ -689,7 +689,7 @@ export const products = [
       fatGrams: 0,
       sugarGrams: 0,
       sodiumMilligrams: 0,
-      servingSize: "5g",
+      servingSize: "1 scoop (6g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GGVNVV4K?tag=macrosaver02-20", asin: "B0GGVNVV4K" },
@@ -710,7 +710,7 @@ export const products = [
       fatGrams: 0,
       sugarGrams: 0,
       sodiumMilligrams: 0,
-      servingSize: "5g",
+      servingSize: "1 scoop (7g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GGVXMBS7?tag=macrosaver02-20", asin: "B0GGVXMBS7" },
@@ -823,14 +823,14 @@ export const products = [
     category: "pre-workout",
     image: "/products/ghost-legend-sour-strips-rainbow.jpg",
     servings: 30,
-    // Calories corrected to 5 (was 10) per label lookup; sodium not confirmed.
     nutrition: {
-      calories: 5,
+      calories: 10,
       proteinGrams: 0,
-      carbsGrams: 1,
+      carbsGrams: 2,
       fatGrams: 0,
       sugarGrams: 0,
-      servingSize: "1 scoop (13g)",
+      caffeineMilligrams: 300,
+      servingSize: "1 scoop (22.5g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0FPPP1SGH?tag=macrosaver02-20", asin: "B0FPPP1SGH" },
@@ -863,14 +863,14 @@ export const products = [
     category: "pre-workout",
     image: "/products/ghost-legend-sonic-ocean-water.jpg",
     servings: 30,
-    // Calories corrected to 5 (was 10) per label lookup; sodium not confirmed.
     nutrition: {
       calories: 5,
       proteinGrams: 0,
       carbsGrams: 1,
       fatGrams: 0,
       sugarGrams: 0,
-      servingSize: "1 scoop (13g)",
+      caffeineMilligrams: 300,
+      servingSize: "1 scoop (20g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0FB1XGNB9?tag=macrosaver02-20", asin: "B0FB1XGNB9" },
@@ -1063,14 +1063,15 @@ export const products = [
     category: "pre-workout",
     image: "/products/prosupps-mr-hyde-signature-blue-razz-30srv.jpg",
     servings: 30,
-    nutritionNote: "Sodium is carried over from the same-flavor 12-stick-pack formula and was not independently verified for this package size.",
+    nutritionNote: "Calories, carbs, fat, and sodium are not listed on the supplement facts panel.",
     nutrition: {
       proteinGrams: 0,
       carbsGrams: 0,
       fatGrams: 0,
       sugarGrams: 0,
-      sodiumMilligrams: 75,
-      servingSize: "1 scoop (12.6g)",
+      creatineGrams: 1,
+      caffeineMilligrams: 196,
+      servingSize: "1 scoop (7.16g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B07HNFF75B?tag=macrosaver02-20", asin: "B07HNFF75B" },
@@ -1090,6 +1091,7 @@ export const products = [
       carbsGrams: 0,
       fatGrams: 0,
       sugarGrams: 0,
+      caffeineMilligrams: 200,
       servingSize: "1 stick pack",
     },
     offers: [
@@ -1429,7 +1431,7 @@ export const products = [
     category: "creatine",
     image: "/products/sports-research-creatine-monohydrate-veggie-capsules.png",
     servings: 30,
-    nutrition: { proteinGrams: 0, calories: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0, servingSize: "4 capsules" },
+    nutrition: { proteinGrams: 0, calories: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0, creatineGrams: 5, servingSize: "4 capsules" },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fcreatine-monohydrate-veggie-capsules"  },
     ]
@@ -1963,14 +1965,13 @@ export const products = [
     category: "protein",
     image: "/products/dymatize-elite-casein-vanilla.jpg",
     servings: 55,
-    nutritionNote: "Carbohydrates are estimated from calorie math rather than a direct label read.",
     nutrition: {
       proteinGrams: 25,
       calories: 120,
-      carbsGrams: 1,
+      carbsGrams: 2,
       fatGrams: 1.5,
       sugarGrams: 0,
-      sodiumMilligrams: 180,
+      sodiumMilligrams: 100,
       servingSize: "2 scoops (33g)",
     },
     offers: [
@@ -2027,8 +2028,7 @@ export const products = [
     additionalCategories: ["food-drink"],
     image: "/products/spylt-max-chocolate.jpg",
     servings: 12,
-    // Sodium not confirmed.
-    nutrition: { proteinGrams: 20, calories: 90, carbsGrams: 3, fatGrams: 0, sugarGrams: 0, servingSize: "1 can (11 fl oz)" },
+    nutrition: { proteinGrams: 20, calories: 90, carbsGrams: 3, fatGrams: 0.5, sugarGrams: 0, caffeineMilligrams: 140, sodiumMilligrams: 320, servingSize: "1 can (11 fl oz)" },
     approvedBy: ["geo"],
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0CS2D278X?tag=macrosaver02-20", asin: "B0CS2D278X" },
@@ -2042,7 +2042,7 @@ export const products = [
     additionalCategories: ["food-drink"],
     image: "/products/spylt-vanilla-milkshake.jpg",
     servings: 12,
-    nutrition: { proteinGrams: 20, calories: 90, carbsGrams: 1, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 290, servingSize: "1 can (11 fl oz)" },
+    nutrition: { proteinGrams: 20, calories: 90, carbsGrams: 1, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 290, caffeineMilligrams: 60, servingSize: "1 can (11 fl oz)" },
     approvedBy: ["geo"],
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0CS24964G?tag=macrosaver02-20", asin: "B0CS24964G" },
@@ -2479,9 +2479,7 @@ export const products = [
     additionalCategories: ["food-drink"],
     image: "/products/core-power-vanilla.webp",
     servings: 12,
-    nutrition: { proteinGrams: 26, servingSize: "1 bottle (14 fl oz)", calories: 170 },
-    nutritionNote:
-      "Calories, carbs, fat, and sugar were not independently verified from this product's label.",
+    nutrition: { proteinGrams: 26, carbsGrams: 6, fatGrams: 4.5, sugarGrams: 5, sodiumMilligrams: 260, servingSize: "1 bottle (14 fl oz)", calories: 170 },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B07LCZC2C2?tag=macrosaver02-20", asin: "B07LCZC2C2" },
     ]
@@ -2494,9 +2492,7 @@ export const products = [
     additionalCategories: ["food-drink"],
     image: "/products/core-power-elite-chocolate.webp",
     servings: 12,
-    nutrition: { proteinGrams: 42, servingSize: "1 bottle (14 fl oz)", calories: 230, carbsGrams: 9, fatGrams: 3.5 },
-    nutritionNote:
-      "Calories, carbs, fat, and sugar were not independently verified from this product's label.",
+    nutrition: { proteinGrams: 42, sugarGrams: 7, sodiumMilligrams: 260, servingSize: "1 bottle (14 fl oz)", calories: 230, carbsGrams: 9, fatGrams: 3.5 },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B01DDIRDZA?tag=macrosaver02-20", asin: "B01DDIRDZA" },
     ]
@@ -2538,9 +2534,7 @@ export const products = [
     category: "protein",
     image: "/products/myprotein-clear-whey-isolate-peach-mango.jpg",
     servings: 20,
-    nutrition: { calories: 80, proteinGrams: 20, sugarGrams: 0, servingSize: "1 scoop (25g)", carbsGrams: 0, fatGrams: 0, sodiumMilligrams: 10 },
-    nutritionNote:
-      "Carbs, fat, and sodium were not independently verified from this product's label.",
+    nutrition: { calories: 80, proteinGrams: 20, sugarGrams: 0, servingSize: "1 scoop (24g)", carbsGrams: 0, fatGrams: 0, sodiumMilligrams: 10 },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0921FLKYK?tag=macrosaver02-20", asin: "B0921FLKYK" },
     ]
@@ -2553,9 +2547,7 @@ export const products = [
     additionalCategories: ["food-drink"],
     image: "/products/premier-protein-cafe-latte.jpg",
     servings: 12,
-    nutrition: { calories: 160, proteinGrams: 30, servingSize: "1 bottle (11 fl oz)", carbsGrams: 4, fatGrams: 3 },
-    nutritionNote:
-      "Carbs, fat, and sugar were not independently verified from this product's label.",
+    nutrition: { calories: 160, proteinGrams: 30, sugarGrams: 1, sodiumMilligrams: 260, servingSize: "1 bottle (11 fl oz)", carbsGrams: 4, fatGrams: 3 },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0DFJP6LZF?tag=macrosaver02-20", asin: "B0DFJP6LZF" },
     ]
@@ -3030,7 +3022,7 @@ export const products = [
     category: "protein",
     image: "/products/myprotein-clear-whey-isolate-blue-raspberry.jpg",
     servings: 20,
-    nutrition: { calories: 80, proteinGrams: 20, sugarGrams: 0, servingSize: "1 scoop (25g)" },
+    nutrition: { calories: 90, proteinGrams: 20, sugarGrams: 0, servingSize: "1 scoop (25g)" },
     nutritionNote: "Carbs, fat, and sodium were not independently verified from this product's label.",
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0D8K5BMVH?tag=macrosaver02-20", asin: "B0D8K5BMVH" },
@@ -3043,7 +3035,7 @@ export const products = [
     category: "protein",
     image: "/products/myprotein-clear-whey-isolate-fruit-punch.jpg",
     servings: 20,
-    nutrition: { calories: 80, proteinGrams: 20, sugarGrams: 0, servingSize: "1 scoop (25g)" },
+    nutrition: { calories: 90, proteinGrams: 20, sugarGrams: 0, servingSize: "1 scoop (25g)" },
     nutritionNote: "Carbs, fat, and sodium were not independently verified from this product's label.",
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0FNRQHHJL?tag=macrosaver02-20", asin: "B0FNRQHHJL" },
@@ -3069,7 +3061,7 @@ export const products = [
     category: "protein",
     image: "/products/myprotein-clear-whey-isolate-orange-cream.jpg",
     servings: 20,
-    nutrition: { calories: 80, proteinGrams: 20, sugarGrams: 0, servingSize: "1 scoop (25g)" },
+    nutrition: { calories: 90, proteinGrams: 20, sugarGrams: 0, servingSize: "1 scoop (25g)" },
     nutritionNote: "Carbs, fat, and sodium were not independently verified from this product's label.",
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0FNRSW3MG?tag=macrosaver02-20", asin: "B0FNRSW3MG" },
@@ -3108,7 +3100,7 @@ export const products = [
     category: "protein",
     image: "/products/myprotein-clear-whey-isolate-peach-mango-19lb.jpg",
     servings: 35,
-    nutrition: { calories: 80, proteinGrams: 20, sugarGrams: 0, servingSize: "1 scoop (25g)", fatGrams: 0 },
+    nutrition: { calories: 80, proteinGrams: 20, sugarGrams: 0, servingSize: "1 scoop (24g)", fatGrams: 0 },
     nutritionNote: "Carbs, fat, and sodium were not independently verified from this product's label.",
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0H5MDF5Z4?tag=macrosaver02-20", asin: "B0H5MDF5Z4" },
@@ -3121,7 +3113,7 @@ export const products = [
     category: "creatine",
     image: "/products/nutricost-creatine-coastal-explosion.jpg",
     servings: 75,
-    nutrition: { calories: 0, proteinGrams: 0, creatineGrams: 5, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0, servingSize: "5g" },
+    nutrition: { calories: 0, proteinGrams: 0, creatineGrams: 5, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0, servingSize: "1 scoop (7g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0FV961TDN?tag=macrosaver02-20", asin: "B0FV961TDN" },
     ]
@@ -3133,7 +3125,7 @@ export const products = [
     category: "creatine",
     image: "/products/nutricost-creatine-green-behemoth.jpg",
     servings: 68,
-    nutrition: { calories: 0, proteinGrams: 0, creatineGrams: 5, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 170, servingSize: "7g" },
+    nutrition: { calories: 0, proteinGrams: 0, creatineGrams: 5, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 170, servingSize: "1 scoop (7g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0H6GRWNYS?tag=macrosaver02-20", asin: "B0H6GRWNYS" },
     ]
@@ -3145,7 +3137,7 @@ export const products = [
     category: "creatine",
     image: "/products/nutricost-creatine-mandarin-orange.jpg",
     servings: 74,
-    nutrition: { calories: 0, proteinGrams: 0, creatineGrams: 5, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0, servingSize: "5g" },
+    nutrition: { calories: 0, proteinGrams: 0, creatineGrams: 5, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0, servingSize: "1 scoop (7g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0DDMR2RX5?tag=macrosaver02-20", asin: "B0DDMR2RX5" },
     ]
@@ -3157,7 +3149,7 @@ export const products = [
     category: "creatine",
     image: "/products/nutricost-creatine-mandarin-orange-2pack.jpg",
     servings: 148,
-    nutrition: { calories: 0, proteinGrams: 0, creatineGrams: 5, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0, servingSize: "5g" },
+    nutrition: { calories: 0, proteinGrams: 0, creatineGrams: 5, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0, servingSize: "1 scoop (7g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GGV7X8FB?tag=macrosaver02-20", asin: "B0GGV7X8FB" },
     ]
@@ -3169,7 +3161,7 @@ export const products = [
     category: "creatine",
     image: "/products/nutricost-creatine-white-behemoth.jpg",
     servings: 67,
-    nutrition: { calories: 0, proteinGrams: 0, creatineGrams: 5, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 170, servingSize: "7g" },
+    nutrition: { calories: 0, proteinGrams: 0, creatineGrams: 5, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 170, servingSize: "1 scoop (7g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0H6GWM3Y2?tag=macrosaver02-20", asin: "B0H6GWM3Y2" },
     ]
@@ -3181,7 +3173,7 @@ export const products = [
     category: "creatine",
     image: "/products/nutricost-creatine-unflavored-1kg-2pack.jpg",
     servings: 400,
-    nutrition: { calories: 0, proteinGrams: 0, creatineGrams: 5, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0, servingSize: "5g" },
+    nutrition: { calories: 0, proteinGrams: 0, creatineGrams: 5, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0, servingSize: "1 scoop (5g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0HB2M9WF7?tag=macrosaver02-20", asin: "B0HB2M9WF7" },
     ]
@@ -3193,7 +3185,7 @@ export const products = [
     category: "protein",
     image: "/products/optimum-nutrition-double-rich-chocolate-068lb.png",
     servings: 10,
-    nutrition: { calories: 120, proteinGrams: 24, carbsGrams: 3, fatGrams: 1.5, sugarGrams: 1, sodiumMilligrams: 130, servingSize: "1 scoop (30g)" },
+    nutrition: { calories: 120, proteinGrams: 24, carbsGrams: 3, fatGrams: 1.5, sugarGrams: 1, sodiumMilligrams: 130, servingSize: "1 scoop (31g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0F1ZV7PWW?tag=macrosaver02-20", asin: "B0F1ZV7PWW" },
     ]
@@ -3205,7 +3197,7 @@ export const products = [
     category: "protein",
     image: "/products/optimum-nutrition-double-rich-chocolate-10lb.jpg",
     servings: 148,
-    nutrition: { calories: 120, proteinGrams: 24, carbsGrams: 3, fatGrams: 1.5, sugarGrams: 1, sodiumMilligrams: 130, servingSize: "1 scoop (30g)" },
+    nutrition: { calories: 120, proteinGrams: 24, carbsGrams: 3, fatGrams: 1.5, sugarGrams: 1, sodiumMilligrams: 130, servingSize: "1 scoop (31g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B000GIQT2O?tag=macrosaver02-20", asin: "B000GIQT2O" },
     ]
@@ -3277,7 +3269,7 @@ export const products = [
     category: "protein",
     image: "/products/optimum-nutrition-double-rich-chocolate-5lb-4pack.jpg",
     servings: 296,
-    nutrition: { calories: 120, proteinGrams: 24, carbsGrams: 3, fatGrams: 1.5, sugarGrams: 1, sodiumMilligrams: 130, servingSize: "1 scoop (30g)" },
+    nutrition: { calories: 120, proteinGrams: 24, carbsGrams: 3, fatGrams: 1.5, sugarGrams: 1, sodiumMilligrams: 130, servingSize: "1 scoop (31g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/s?k=Optimum%20Nutrition%20Gold%20Standard%20100%25%20Whey%20-%20Double%20Rich%20Chocolate%20(5%20Pound%2C%20Pack%20of%204)&tag=macrosaver02-20" },
     ]
@@ -3346,8 +3338,7 @@ export const products = [
     image: "/products/premier-protein-vanilla.png",
     additionalCategories: ["food-drink"],
     servings: 12,
-    nutrition: { calories: 160, proteinGrams: 30, servingSize: "1 bottle (11 fl oz)", carbsGrams: 2 },
-    nutritionNote: "Carbs, fat, and sugar were not independently verified from this product's label.",
+    nutrition: { calories: 160, proteinGrams: 30, fatGrams: 3, sugarGrams: 1, sodiumMilligrams: 250, servingSize: "1 bottle (11 fl oz)", carbsGrams: 3 },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B008JGIZNQ?tag=macrosaver02-20", asin: "B008JGIZNQ" },
     ]
@@ -3360,8 +3351,7 @@ export const products = [
     image: "/products/premier-protein-shake-cafe-latte-4pack.jpg",
     additionalCategories: ["food-drink"],
     servings: 4,
-    nutrition: { calories: 160, proteinGrams: 30, servingSize: "1 bottle (11 fl oz)", carbsGrams: 4, fatGrams: 3 },
-    nutritionNote: "Carbs, fat, and sugar were not independently verified from this product's label.",
+    nutrition: { calories: 160, proteinGrams: 30, sugarGrams: 1, sodiumMilligrams: 260, servingSize: "1 bottle (11 fl oz)", carbsGrams: 4, fatGrams: 3 },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B08NTY1787?tag=macrosaver02-20", asin: "B08NTY1787" },
     ]
@@ -4113,7 +4103,7 @@ export const products = [
     category: "creatine",
     image: "/products/nutricost-creatine-sour-watermelon.png",
     servings: 68,
-    nutrition: { calories: 0, proteinGrams: 0, creatineGrams: 5, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, servingSize: "7g" },
+    nutrition: { calories: 0, proteinGrams: 0, creatineGrams: 5, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, servingSize: "1 scoop (7g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GFPV95CC?tag=macrosaver02-20", asin: "B0GFPV95CC" },
     ]

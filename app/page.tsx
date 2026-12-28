@@ -1,27 +1,24 @@
 import type { Metadata } from "next";
-import Hero from "@/components/Hero"; // <-- The Glow Up!
-import CategoryRow from "@/components/CategoryRow";
-import FilterDrawer from "@/components/FilterDrawer";
+import Link from "next/link";
 import Champions from "@/components/Champions";
+import HomeFrontPage from "@/components/HomeFrontPage";
 import SearchBar from "@/components/SearchBar";
-import { products } from "@/data/products";
-import { CATEGORY_SLUGS, CATEGORY_TITLES } from "@/lib/categories";
-import { SITE_URL, SITE_NAME } from "@/lib/site";
-import { getCatalogFacets } from "@/lib/catalog-facets";
+import { BEST_PICK_SECTIONS } from "@/lib/best-picks";
 import { parseCatalogQuery } from "@/lib/catalog-query";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
 
-const HOMEPAGE_PREVIEW_COUNT = 4;
-const HOME_TITLE = `${SITE_NAME} | Compare Supplement Nutrition & Value`;
+const HOME_TITLE = `${SITE_NAME} | Best Protein, Creatine & Pre-Workout Picks`;
 const HOME_DESCRIPTION =
-  "Compare protein powder, pre-workout, creatine, and other supplements by protein density and nutrition value, then enter your own price to calculate cost per serving.";
+  "The best protein powders, shakes, creatine, pre-workout, and electrolytes, picked by what's on the label. Plus high-protein recipes and buying guides.";
+
+type HomeSearchParams = Promise<{ [key: string]: string | string[] | undefined }>;
 
 export async function generateMetadata({
   searchParams,
 }: {
-  searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
+  searchParams: HomeSearchParams;
 }): Promise<Metadata> {
-  const resolvedSearchParams = await searchParams;
-  const hasQuery = Object.keys(resolvedSearchParams).length > 0;
+  const hasQuery = Object.keys(await searchParams).length > 0;
 
   return {
     title: { absolute: HOME_TITLE },
@@ -36,84 +33,41 @@ export async function generateMetadata({
   };
 }
 
-export default async function Home({
-  searchParams,
-}: {
-  searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
-}) {
+export default async function Home({ searchParams }: { searchParams: HomeSearchParams }) {
   const resolvedSearchParams = await searchParams;
-  const facets = getCatalogFacets();
-  const listingQuery = parseCatalogQuery(resolvedSearchParams, {
-    allowSearch: true,
-  });
-
-  const categoriesWithProducts = CATEGORY_SLUGS.filter((slug) =>
-    products.some(
-      (p) =>
-        p.category === slug ||
-        (p.additionalCategories as readonly string[] | undefined)?.includes(slug)
-    )
-  );
+  const { hasListingIntent } = parseCatalogQuery(resolvedSearchParams, { allowSearch: true });
 
   return (
-    <main className="min-h-screen text-gray-100 font-sans">
+    <main className="min-h-screen font-sans text-gray-100">
+      <div className="mx-auto w-full max-w-[1300px] px-4 pb-24 sm:px-6 lg:px-8">
+        <nav aria-label="Popular picks" className="border-b border-gray-800">
+          <ul className="flex gap-6 overflow-x-auto whitespace-nowrap py-1 [scrollbar-width:none]">
+            {BEST_PICK_SECTIONS.map((section) => (
+              <li key={section.id}>
+                <Link
+                  href={`/best#${section.id}`}
+                  className="block py-3 text-sm font-bold text-gray-300 hover:text-[#a3e635]"
+                >
+                  {section.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
-      {/* 1. The Brand New Hero Section! */}
-      <Hero />
-
-      {/* Category Row Section */}
-      <div id="categories" className="w-full max-w-[1600px] mx-auto pt-6 px-4 sm:px-6 lg:px-8 pb-2 scroll-mt-24">
-        {/* We can hide this title now since the Hero is doing the heavy lifting! */}
-        {/* <h2 className="text-2xl font-black text-[#a3e635] tracking-tight uppercase mb-4">
-          Shop by Category
-        </h2> */}
-        <CategoryRow />
-      </div>
-
-      {/* Header & Controls Section */}
-      <div id="best-value" className="w-full max-w-[1600px] mx-auto pt-16 px-4 sm:px-6 lg:px-8 scroll-mt-24">
-        <div className="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-6 border-b border-gray-800 pb-6">
-          <div className="border-l-4 border-[#a3e635] pl-4">
-            <h2 className="text-3xl font-black text-white tracking-widest uppercase">
-              Best Value Picks
-            </h2>
-          </div>
-
-          <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
-            <SearchBar />
-          </div>
-        </div>
-      </div>
-
-      {/* Main Grid & Filters Section */}
-      <div className="w-full max-w-[1600px] mx-auto flex flex-col lg:flex-row items-start gap-8 px-4 sm:px-6 lg:px-8 pb-24">
-
-        <div className="w-full lg:w-[280px] shrink-0">
-            <FilterDrawer facets={facets} />
+        {/* The search box stays in the same place in both views so typing never loses focus. */}
+        <div className="flex flex-col justify-between gap-4 py-7 sm:flex-row sm:items-center">
+          <h1 className="text-xl font-black tracking-tight text-white sm:text-2xl">
+            {hasListingIntent ? "Search results" : "The best supplements, picked by the label"}
+          </h1>
+          <SearchBar />
         </div>
 
-        <div className="flex-1 w-full min-w-0">
-          {listingQuery.hasListingIntent ? (
-            <Champions
-              searchParams={resolvedSearchParams}
-              title="Filtered Products"
-              paginationPath="/"
-            />
-          ) : (
-            <div className="flex flex-col gap-16">
-              {categoriesWithProducts.map((slug) => (
-                <Champions
-                  key={slug}
-                  filterCategory={slug}
-                  limit={HOMEPAGE_PREVIEW_COUNT}
-                  title={CATEGORY_TITLES[slug] || slug}
-                  viewAllHref={`/category/${slug}`}
-                />
-              ))}
-            </div>
-          )}
-        </div>
-
+        {hasListingIntent ? (
+          <Champions searchParams={resolvedSearchParams} title="Matching products" paginationPath="/" />
+        ) : (
+          <HomeFrontPage />
+        )}
       </div>
     </main>
   );

@@ -5,7 +5,6 @@ import {
   extractFlavor,
   getCaloriesPerGramProtein,
   getProteinConcentration,
-  hasAvailableOffer,
   supportsServingMetrics,
 } from "@/lib/macrosaver-engine";
 import type { Product } from "@/data/types";
@@ -128,7 +127,6 @@ export default function Champions({
           const hasProtein = servingMetricsApply && item.nutrition.proteinGrams > 0;
           const proteinConcentration = hasProtein ? getProteinConcentration(item) : null;
           const caloriesPerGramProtein = hasProtein ? getCaloriesPerGramProtein(item) : null;
-          const hasOffer = hasAvailableOffer(item);
 
           const theme = getTheme(item.category);
 
@@ -205,7 +203,7 @@ export default function Champions({
                 )}
 
                 <div className={`w-full mt-4 py-2 text-[11px] font-black uppercase tracking-widest text-black rounded transition-transform hover:scale-[1.02] flex items-center justify-center gap-2 ${theme.bg} ${theme.hoverBg}`}>
-                  {hasOffer ? "Check Price (paid link) →" : "View Details →"}
+                  View Details →
                 </div>
               </div>
               </Link>

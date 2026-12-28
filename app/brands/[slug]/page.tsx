@@ -22,7 +22,7 @@ export async function generateMetadata({
   if (!brand) return {};
 
   const query = await searchParams;
-  const title = `${brand.name} Products & Value`;
+  const title = `${brand.name} Products & Nutrition`;
   const description = `${brand.intro} Compare nutrition facts and protein concentration across ${brand.name} products.`;
   const hasQuery = Object.values(query).some((value) => value !== undefined);
 

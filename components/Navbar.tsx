@@ -6,6 +6,7 @@ import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 
 const navLinks = [
+  { href: "/best", label: "Best Picks" },
   { href: "/category/protein", label: "Protein" },
   { href: "/category/pre-workout", label: "Pre-Workout" },
   { href: "/category/creatine", label: "Creatine" },
@@ -16,7 +17,6 @@ const navLinks = [
   { href: "/category/gut-health", label: "Gut Health" },
   { href: "/category/multivitamin", label: "Multivitamin" },
   { href: "/guides", label: "Guides" },
-  { href: "/best", label: "Comparisons" },
   { href: "/recipes", label: "Recipes" },
 ];
 
@@ -36,7 +36,7 @@ export default function Navbar() {
               Macro<span className="text-white">Saver</span>
             </span>
             <span className="mt-1 hidden text-[9px] font-bold uppercase tracking-widest text-lime-500/80 2xl:block">
-              Know Where Every Dollar Goes
+              Picked by the Label
             </span>
           </div>
         </Link>
@@ -53,9 +53,6 @@ export default function Navbar() {
               {link.label}
             </Link>
           ))}
-          <Link href="/#best-value" className="hover:text-white transition duration-150 text-lime-500">
-            Nutrition Rankings
-          </Link>
         </nav>
 
         {/* CTA ACTIONS */}
@@ -92,13 +89,6 @@ export default function Navbar() {
               {link.label}
             </Link>
           ))}
-          <Link
-            href="/#best-value"
-            onClick={() => setMenuOpen(false)}
-            className="py-3 text-lime-500 hover:text-lime-400 transition duration-150"
-          >
-            Nutrition Rankings
-          </Link>
         </nav>
       )}
     </header>

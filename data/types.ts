@@ -30,6 +30,8 @@ export type NutritionFacts = {
   sugarGrams?: number;
   sodiumMilligrams?: number;
   creatineGrams?: number;
+  /** Per serving, only when the label states a number. */
+  caffeineMilligrams?: number;
   electrolytesMilligrams?: number;
 };
 

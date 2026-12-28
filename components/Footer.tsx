@@ -35,10 +35,8 @@ export default function Footer() {
           <p className="text-[11px] text-gray-400 text-center leading-relaxed">
             <strong>Disclaimer:</strong>{" "}
             {AMAZON_ASSOCIATE_ACTIVE && "As an Amazon Associate I earn from qualifying purchases. "}
-            MacroSaver may earn a commission from retailer links on this site at no extra cost to
-            you. MacroSaver does not store, track, or display retailer prices — rankings are based
-            on nutrition data, and any cost figures you see come from the price you type into our
-            on-page value calculator. Always verify current price and availability with the
+            MacroSaver may earn a commission from retailer links on this site. Rankings are
+            based on nutrition data. Always check the product label and availability with the
             retailer before buying.
           </p>
         </div>

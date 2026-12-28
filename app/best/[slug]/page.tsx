@@ -97,7 +97,7 @@ function ArticleShell({
         <Breadcrumbs
           items={[
             { label: "Home", href: "/" },
-            { label: "Best Value", href: "/best" },
+            { label: "Best Picks", href: "/best" },
             { label: title },
           ]}
         />
@@ -125,9 +125,7 @@ function ArticleShell({
         {children}
 
         <p className="text-[11px] text-gray-500 leading-relaxed border-t border-gray-800 pt-6 pb-16">
-          Rankings on this page are generated from nutrition data in our catalog — no stored or
-          tracked retailer prices are involved. Use the value calculator on each product page to
-          work out cost per serving from the price you see at the retailer.{" "}
+          Rankings on this page are generated from the nutrition data in our catalog.{" "}
           <Link href="/about#corrections" className="underline hover:text-gray-300">
             Report a correction
           </Link>
@@ -190,7 +188,7 @@ function ProductRow({
           rel="nofollow sponsored noopener"
           className="shrink-0 rounded border border-gray-700 px-3 py-2 text-[10px] font-black uppercase tracking-widest text-gray-200 hover:border-[#a3e635] hover:text-white transition-colors"
         >
-          Check price (paid link) →
+          View at {offer.retailer} (paid link) →
         </a>
       )}
     </div>
@@ -205,7 +203,7 @@ function RankedListArticle({ article, slug }: { article: BestValueArticle; slug:
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-      { "@type": "ListItem", position: 2, name: "Best Value", item: `${SITE_URL}/best` },
+      { "@type": "ListItem", position: 2, name: "Best Picks", item: `${SITE_URL}/best` },
       { "@type": "ListItem", position: 3, name: article.title, item: `${SITE_URL}/best/${slug}` },
     ],
   };
@@ -248,6 +246,9 @@ function RankedListArticle({ article, slug }: { article: BestValueArticle; slug:
             </dl>
           </section>
         )}
+        <p className="mb-4 text-sm text-gray-400">
+          Flavors and sizes with the same numbers are grouped into one entry.
+        </p>
         <div className="pb-16">
           {ranked.length === 0 ? (
             <div className="py-12 text-center text-gray-400 text-sm border-2 border-dashed border-gray-800 rounded-xl">
@@ -341,7 +342,7 @@ function BrandComparisonArticlePage({ article, slug }: { article: BrandCompariso
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-      { "@type": "ListItem", position: 2, name: "Best Value", item: `${SITE_URL}/best` },
+      { "@type": "ListItem", position: 2, name: "Best Picks", item: `${SITE_URL}/best` },
       { "@type": "ListItem", position: 3, name: article.title, item: `${SITE_URL}/best/${slug}` },
     ],
   };

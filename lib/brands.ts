@@ -36,7 +36,7 @@ export const BRANDS: Brand[] = [
   {
     slug: "nutricost",
     name: "Nutricost",
-    intro: "A value-focused brand with a wide catalog of no-frills supplement basics.",
+    intro: "A brand with a wide catalog of no-frills supplement basics.",
   },
   {
     slug: "liquid-iv",

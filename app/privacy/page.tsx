@@ -29,7 +29,7 @@ export default function PrivacyPolicy() {
         <section className="space-y-3">
           <h2 className="text-xl font-bold text-white">What you can use without an account</h2>
           <p className="leading-relaxed text-gray-400">
-            You do not need an account to browse products, calculate value metrics, compare products,
+            You do not need an account to browse products, compare products,
             or read guides and recipes. MacroSaver does not process payments; purchases happen on a
             retailer&apos;s site under that retailer&apos;s own terms and privacy policy.
           </p>
@@ -72,7 +72,7 @@ export default function PrivacyPolicy() {
             receives your IP address, browser and device information, and the page you viewed;
             Google processes that data under its own privacy terms. We have turned off Google
             advertising features and ad personalization for this property, and we do not send
-            prices or any information you type into the site. You can block analytics with a
+            any information you type into the site. You can block analytics with a
             browser extension or your browser&apos;s tracking settings, or use Google&apos;s opt-out
             add-on.
           </p>
@@ -84,10 +84,8 @@ export default function PrivacyPolicy() {
             {AMAZON_ASSOCIATE_ACTIVE && "As an Amazon Associate I earn from qualifying purchases. "}
             Product links elsewhere on the site may contain affiliate identifiers. When you follow one, the retailer or
             affiliate network may use cookies or similar technologies to attribute a purchase and
-            may share commission-related reporting with us. MacroSaver may earn a commission without
-            increasing your price. We do not store or track retailer prices; the on-page value
-            calculator runs only on the price you type in, in your browser, and nothing you type is
-            saved or sent to us. Retailers, affiliate networks, Supabase, and the site&apos;s hosting
+            may share commission-related reporting with us. MacroSaver may earn a commission when you
+            buy through one of these links. Retailers, affiliate networks, Supabase, and the site&apos;s hosting
             provider process data under their own privacy terms.
           </p>
         </section>

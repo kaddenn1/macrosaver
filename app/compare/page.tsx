@@ -4,7 +4,7 @@ import { SITE_URL, SITE_NAME } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Compare Products",
-  description: `Compare price, cost per serving, and nutrition facts side by side on ${SITE_NAME}.`,
+  description: `Compare nutrition facts and serving sizes side by side on ${SITE_NAME}.`,
   alternates: { canonical: `${SITE_URL}/compare` },
   robots: { index: false, follow: true },
 };
@@ -17,7 +17,7 @@ export default function ComparePage() {
           Compare Products
         </h1>
         <p className="text-gray-400 text-sm mb-8">
-          Side-by-side pricing and nutrition facts for the products you picked.
+          Side-by-side nutrition facts for the products you picked.
         </p>
 
         <CompareTable />

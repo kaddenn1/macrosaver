@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { SITE_NAME } from "@/lib/site";
 
-export const alt = `${SITE_NAME} supplement value comparison`;
+export const alt = `${SITE_NAME} supplement picks and nutrition comparisons`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -34,7 +34,7 @@ export default function Image() {
             marginTop: 24,
           }}
         >
-          Know Where Every Dollar Goes
+          Picked by the Label
         </div>
       </div>
     ),

@@ -25,33 +25,29 @@ export const GUIDES: Guide[] = [
     category: "protein",
     categoryLabel: "Protein Powder",
     summary:
-      "How to pick a protein powder based on what actually matters — protein per dollar, digestion, and how you'll use it — instead of the sticker price on the tub.",
+      "How to pick a protein powder based on what actually matters: how much of each scoop is protein, digestion, and how you'll use it.",
     sections: [
       {
         heading: "Whey concentrate vs. whey isolate vs. plant protein",
-        body: "Whey concentrate generally retains more lactose and fat than whey isolate, while isolate usually costs more per serving. Individual tolerance and product formulations vary, so compare the ingredient list and nutrition label rather than assuming one form will digest or mix better for everyone. Plant-based powders avoid dairy, but their protein sources and amino-acid profiles differ by product."
+        body: "Whey concentrate generally retains more lactose and fat than whey isolate, while isolate is filtered further and is usually higher in protein by weight. Individual tolerance and product formulations vary, so compare the ingredient list and nutrition label rather than assuming one form will digest or mix better for everyone. Plant-based powders avoid dairy, but their protein sources and amino-acid profiles differ by product."
       },
       {
-        heading: "Judge it by cost per gram of protein, not price per tub",
-        body: "A lower-priced tub can still cost more per gram of protein when serving sizes and serving counts differ. Price divided by the total labeled grams of protein is one useful value measure; ingredients, dietary needs, taste, and tolerance still matter. MacroSaver calculates this label-based metric where the required data is available."
+        heading: "Judge it by protein per scoop, not the size of the tub",
+        body: "A bigger tub or a bigger scoop does not always mean more protein. Divide the grams of protein by the grams in one serving to see how much of each scoop is actually protein; ingredients, dietary needs, taste, and tolerance still matter. MacroSaver calculates this label-based metric where the required data is available."
       },
       {
         heading: "Check the serving size before you compare flavors",
-        body: "Two tubs of the \"same\" protein can have different scoop sizes across flavors or package sizes, which throws off a naive price comparison. Always check grams of protein per serving on the label, not just the flavor name or container size, especially when a brand sells the same product in multiple bag sizes."
+        body: "Two tubs of the \"same\" protein can have different scoop sizes across flavors or package sizes, which makes a quick comparison misleading. Always check grams of protein per serving on the label, not just the flavor name or container size, especially when a brand sells the same product in multiple bag sizes."
       },
       {
         heading: "Mixability and flavor are real, not just marketing",
-        body: "Taste and texture vary substantially by formula, flavor, and preparation method. Reviews can reveal recurring complaints about clumping or flavor, but they are subjective and should be weighed alongside the label, price, and your own dietary needs."
+        body: "Taste and texture vary substantially by formula, flavor, and preparation method. Reviews can reveal recurring complaints about clumping or flavor, but they are subjective and should be weighed alongside the label and your own dietary needs."
       }
     ],
     faqs: [
       {
         question: "How much protein do I actually need per day?",
         answer: "Protein needs vary with body size, age, diet, activity, goals, and health status. The NIH resource linked below offers general background, while a clinician or registered dietitian can help set an individual target. Protein powder can supplement a diet; it does not need to replace protein-rich foods."
-      },
-      {
-        question: "Is a more expensive protein powder always better?",
-        answer: "Not necessarily. Price differences often come down to processing (isolate vs. concentrate), added ingredients like digestive enzymes, or brand marketing rather than a meaningful difference in muscle-building effect. Compare cost per gram of protein first, then let taste and digestion be the tiebreaker."
       },
       {
         question: "Can I take protein powder if I'm lactose intolerant?",
@@ -65,14 +61,14 @@ export const GUIDES: Guide[] = [
     category: "creatine",
     categoryLabel: "Creatine",
     summary:
-      "How to compare creatine forms, labeled serving sizes, and cost per gram without treating marketing claims as settled evidence.",
+      "How to compare creatine forms, labeled serving sizes, and ingredient lists without treating marketing claims as settled evidence.",
     sections: [
       {
         heading: "Monohydrate is the default for a reason",
-        body: "Creatine monohydrate is the form most commonly studied for exercise performance and is often inexpensive per gram. Other forms may make absorption or comfort claims, but those claims should be checked against independent evidence. Compare the labeled creatine amount and price, and discuss suitability with a clinician if you have a medical condition or take medication."
+        body: "Creatine monohydrate is the form most commonly studied for exercise performance. Other forms may make absorption or comfort claims, but those claims should be checked against independent evidence. Compare the labeled creatine amount, and discuss suitability with a clinician if you have a medical condition or take medication."
       },
       {
-        heading: "Watch the scoop size, not just the tub price",
+        heading: "Watch the scoop size, not just the tub size",
         body: "Serving sizes differ across products, so compare the labeled grams of creatine per serving as well as the serving count. A smaller scoop is not necessarily misleading, but it can make two tubs look more similar than they are. The NIH source below summarizes studied amounts; it is not a personalized dosing recommendation."
       },
       {
@@ -85,7 +81,7 @@ export const GUIDES: Guide[] = [
       },
       {
         heading: "Powder, capsules, gummies, or a blended formula",
-        body: "Plain powder is often less expensive per gram, while capsules, gummies, and flavored products may charge more for convenience. Blends add ingredients that should be evaluated separately; their presence does not by itself establish a performance advantage. Compare the actual creatine amount, full ingredient list, and cost per serving."
+        body: "Plain powder is the simplest option and mixes into most drinks, while capsules, gummies, and flavored products trade that for convenience and may take several pieces per serving. Blends add ingredients that should be evaluated separately; their presence does not by itself establish a performance advantage. Compare the actual creatine amount, full ingredient list, and serving size."
       },
       {
         heading: "Put safety claims in context",
@@ -102,8 +98,8 @@ export const GUIDES: Guide[] = [
         answer: "Studies summarized by NIH provide useful safety context, but they do not guarantee that daily, long-term use is appropriate for every person. Discuss use with a clinician if you have kidney concerns, are pregnant, take medication, or plan to use more than the label directs."
       },
       {
-        question: "Do I need a fancy flavored creatine, or is unflavored fine?",
-        answer: "Plain creatine monohydrate has no real flavor and dissolves into most drinks without much fuss. Flavored versions are a convenience premium, not a performance upgrade — unflavored is usually the better per-serving value if you don't mind mixing it into juice or a shake."
+        question: "Do I need flavored creatine, or is unflavored fine?",
+        answer: "Plain creatine monohydrate has no real flavor and dissolves into most drinks without much fuss. Flavored versions are about taste and convenience, not better performance. Unflavored works fine if you don't mind mixing it into juice or a shake."
       },
       {
         question: "How long until I actually notice a difference?",
@@ -136,8 +132,8 @@ export const GUIDES: Guide[] = [
         body: "Products sold as non-stimulant commonly omit caffeine, but the full label still matters because formulas differ. People trying to limit caffeine may prefer them, particularly later in the day. Check all sources of caffeine and other stimulants rather than relying only on a product name."
       },
       {
-        heading: "Cost per serving adds up fast with proprietary blends",
-        body: "Because pre-workout containers vary a lot in scoops-per-tub, the lowest sticker price isn't always the best deal per workout. Compare cost per serving, not per tub, especially between a 20-serving and a 40-serving container of what looks like the same product."
+        heading: "Watch for proprietary blends and serving size",
+        body: "A proprietary blend can list one total weight without saying how much of each ingredient is inside, which makes doses hard to compare. Also check how many scoops the label counts as one serving, so you are comparing the same thing between two products."
       }
     ],
     faqs: [
@@ -176,8 +172,8 @@ export const GUIDES: Guide[] = [
         body: "Sugar content ranges from zero to amounts closer to a traditional sports drink. Carbohydrate can serve as fuel during some prolonged activities, while other buyers may be looking only for minerals and flavor. Check serving size, added sugar, and intended use instead of assuming every electrolyte product serves the same purpose."
       },
       {
-        heading: "Compare cost per serving, not per box",
-        body: "Electrolyte products are sold in everything from single-serve packets to bulk tubs, which makes sticker price comparisons misleading. Divide by the number of servings to see the real cost per drink before deciding a box of packets is cheaper than a tub."
+        heading: "Compare one serving to one serving",
+        body: "Electrolyte products are sold in everything from single-serve packets to bulk tubs, so one serving can be a very different size from product to product. Compare the sodium, sugar, and calories in one serving, and check how much water the label says to mix it with."
       }
     ],
     faqs: [

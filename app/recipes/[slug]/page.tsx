@@ -287,7 +287,7 @@ export default async function RecipePage({
                   <RecipeProductPick
                     product={bestValueProduct}
                     offer={bestValueOffer}
-                    reason={`Best value pick for ${categoryLabel.toLowerCase()}`}
+                    reason={`Another option for ${categoryLabel.toLowerCase()}`}
                   />
                 )}
               </div>
