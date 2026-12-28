@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { readStat } from "@/components/BestPickCard";
+import { capitalize, readStat } from "@/components/BestPickCard";
 import { products } from "@/data/products";
 import type { Product } from "@/data/types";
 import { BEST_PICK_SECTIONS, type BestPick, type BestPickSection } from "@/lib/best-picks";
@@ -54,7 +54,7 @@ const rankings = [...BEST_VALUE_ARTICLES, ...BRAND_COMPARISON_ARTICLES]
 
 function RowHeading({ id, title, href, linkLabel }: { id: string; title: string; href: string; linkLabel: string }) {
   return (
-    <div className="mb-5 flex items-baseline justify-between gap-4 border-t-4 border-[#a3e635] pt-3">
+    <div className="mb-5 flex items-baseline justify-between gap-4 border-t-8 border-gray-100 pt-3">
       <h2 id={id} className="text-2xl font-black tracking-tight text-white sm:text-3xl">
         {title}
       </h2>
@@ -74,19 +74,32 @@ function getPickDetails({ pick }: SectionPick) {
     .filter((s) => s !== null)
     .map((s) => `${s.value} ${s.label}`)
     .join(", ");
-  return { product, facts };
+  return { product, facts, headline, calories };
 }
 
-function PickPhoto({ product, crop, className, sizes }: { product: Product; crop?: boolean; className: string; sizes: string }) {
+function PickPhoto({
+  product,
+  crop,
+  tight,
+  className,
+  sizes,
+}: {
+  product: Product;
+  crop?: boolean;
+  /** Less white space around the product, for small photos. */
+  tight?: boolean;
+  className: string;
+  sizes: string;
+}) {
   return (
-    <div className={`relative overflow-hidden rounded-lg bg-white ${className}`}>
+    <div className={`relative overflow-hidden bg-white ${className}`}>
       {product.image && (
         <Image
           src={product.image}
           alt=""
           fill
           sizes={sizes}
-          className={crop ? "object-cover" : "object-contain p-3"}
+          className={crop ? "object-cover" : tight ? "object-contain" : "object-contain p-3"}
         />
       )}
     </div>
@@ -106,11 +119,24 @@ function PickTile(entry: SectionPick) {
         className="aspect-[4/3]"
         sizes="(max-width: 1024px) 50vw, 300px"
       />
+      {details.headline && (
+        <div className="bg-white px-3 pb-2 text-black">
+          <p className="flex items-end justify-between gap-2 border-t-8 border-black pt-2">
+            <span className="font-extrabold">{capitalize(details.headline.label)}</span>
+            <span className="text-2xl font-black sm:text-3xl leading-none tabular-nums">{details.headline.value}</span>
+          </p>
+          {details.calories && (
+            <p className="mt-2 flex justify-between gap-2 border-t border-black/40 pt-1 text-sm font-bold">
+              <span>Calories</span>
+              <span className="tabular-nums">{details.calories.value}</span>
+            </p>
+          )}
+        </div>
+      )}
       <span className="mt-3 block text-sm font-bold text-[#a3e635]">{section.title}</span>
       <h3 className="mt-1 text-lg font-bold leading-snug text-white group-hover:underline">
         {pick.award}: {pick.name}
       </h3>
-      <p className="mt-1 text-sm text-gray-300">{details.facts}</p>
     </Link>
   );
 }
@@ -156,7 +182,7 @@ function PhotoStory({
   const lead = size === "lead";
   return (
     <Link href={href} className="group block">
-      <div className={`relative overflow-hidden rounded-lg bg-[#111] ${lead ? "aspect-[3/2]" : "aspect-[16/9]"}`}>
+      <div className={`relative overflow-hidden rounded-lg bg-panel ${lead ? "aspect-[3/2]" : "aspect-[16/9]"}`}>
         <Image
           src={image}
           alt=""
@@ -181,30 +207,86 @@ function PhotoStory({
   );
 }
 
+export const PROTEIN_CHOICES = [
+  "30g-plus-protein",
+  "20-29g-protein",
+  "clear-protein",
+  "zero-sugar-protein",
+  "protein-with-caffeine",
+];
+
+/** The one question the front page asks first, set as a nutrition label you can tap. */
+function ProteinChooser() {
+  return (
+    <section aria-labelledby="protein-chooser" className="bg-[#a3e635] text-black">
+      <div className="mx-auto grid w-full max-w-[1300px] grid-cols-1 items-center gap-8 px-4 py-10 sm:px-6 lg:grid-cols-2 lg:gap-14 lg:px-8 lg:py-14">
+        <div className="min-w-0">
+          <h1 id="protein-chooser" className="text-[clamp(2.75rem,6.4vw,5.75rem)] font-black leading-[0.95] tracking-tight">
+            How much protein do you want?
+          </h1>
+          <p className="mt-5 max-w-[42ch] text-lg font-medium leading-relaxed sm:text-xl">
+            {`Pick one. We’ll show you the best few, chosen from ${catalog.length} products by what’s on the label.`}
+          </p>
+        </div>
+        <div className="min-w-0 border-[3px] border-black bg-white px-4 pb-2 pt-3">
+          <p className="border-b-[10px] border-black pb-2 text-3xl font-black tracking-tight [font-stretch:112%] sm:text-4xl">
+            Protein Picks
+          </p>
+          <ul>
+            {PROTEIN_CHOICES.map((id) => {
+              const section = getSection(id);
+              const details = getPickDetails(topPickFrom(id));
+              return (
+                <li key={id} className="border-b border-black last:border-b-0">
+                  <Link href={`/best#${id}`} className="group -mx-4 flex items-center gap-4 px-4 py-2.5 hover:bg-black hover:text-white focus-visible:outline-black">
+                    {details && (
+                      <PickPhoto product={details.product} crop={section.picks[0].cropPhoto} className="h-16 w-16 shrink-0" sizes="96px" tight />
+                    )}
+                    <span className="min-w-0 flex-1">
+                      <span className="block text-xl font-black leading-tight sm:text-2xl">{section.title}</span>
+                      <span className="block truncate text-sm font-medium">
+                        {[...new Set(section.picks.map((pick) => pick.name))].join(", ")}
+                      </span>
+                    </span>
+                    <svg aria-hidden="true" viewBox="0 0 24 24" className="h-6 w-6 shrink-0" fill="none" stroke="currentColor" strokeWidth={3}>
+                      <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export default function HomeFrontPage() {
   const [leadRecipe, ...moreRecipes] = recipeRow;
 
   return (
-    <div className="space-y-16">
+    <>
+    <ProteinChooser />
+    <div className="mx-auto w-full max-w-[1300px] space-y-16 px-4 pb-24 pt-14 sm:px-6 lg:px-8">
       <section aria-label="Top stories" className="grid gap-8 lg:grid-cols-12">
         <div className="lg:col-span-6">
           <PhotoStory
             size="lead"
-            priority
-            href="/best"
-            image="/recipes/protein-smoothie.png"
-            label="Best Picks"
-            title="The best protein, picked by how many grams you want"
-            text="30g and up, 20–29g, clear, or zero sugar. A few winners in each, and who should skip them."
+            href="/best#protein-with-caffeine"
+            image="/products/premier-protein-cafe-latte.jpg"
+            label="Protein With Caffeine"
+            title={`${getSection("protein-with-caffeine").picks.length} protein drinks that can replace your coffee`}
+            text="See how much caffeine and protein is in each one."
           />
         </div>
 
         <div className="grid content-start gap-6 sm:grid-cols-2 lg:col-span-3 lg:grid-cols-1">
           <PhotoStory
-            href="/best#protein-with-caffeine"
-            image="/products/premier-protein-cafe-latte.jpg"
-            label="Protein With Caffeine"
-            title={`${getSection("protein-with-caffeine").picks.length} protein drinks that can replace your coffee`}
+            href="/recipes/protein-smoothie"
+            image="/recipes/protein-smoothie.png"
+            label="Recipe"
+            title="A protein smoothie you can make in 5 minutes"
           />
           {waffles?.image && (
             <PhotoStory
@@ -217,7 +299,7 @@ export default function HomeFrontPage() {
         </div>
 
         <div className="lg:col-span-3">
-          <h2 className="border-t-4 border-[#a3e635] pt-3 text-xl font-black text-white">Quick answers</h2>
+          <h2 className="border-t-8 border-gray-100 pt-3 text-xl font-black text-white">Quick answers</h2>
           <ul>
             {quickAnswers.map(({ guide, question }) => (
               <li key={question} className="border-b border-gray-800 last:border-b-0">
@@ -336,7 +418,7 @@ export default function HomeFrontPage() {
             <li key={slug}>
               <Link
                 href={`/category/${slug}`}
-                className="block rounded-lg border border-gray-700 bg-[#111] px-4 py-4 font-bold text-gray-100 transition-colors hover:border-[#a3e635] hover:text-[#a3e635]"
+                className="block rounded-lg border border-gray-700 bg-panel px-4 py-4 font-bold text-gray-100 transition-colors hover:border-[#a3e635] hover:text-[#a3e635]"
               >
                 {CATEGORY_TITLES[slug]}
               </Link>
@@ -345,5 +427,6 @@ export default function HomeFrontPage() {
         </ul>
       </section>
     </div>
+    </>
   );
 }

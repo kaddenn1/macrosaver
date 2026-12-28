@@ -48,7 +48,7 @@ export default function ReviewForm({ productId }: { productId: string }) {
       <div
         role="status"
         aria-live="polite"
-        className="border border-gray-800 rounded-lg p-4 bg-[#111] text-sm text-gray-300"
+        className="border border-gray-800 rounded-lg p-4 bg-panel text-sm text-gray-300"
       >
         Thanks! Your review is in for moderation and will appear once approved.
       </div>
@@ -59,7 +59,7 @@ export default function ReviewForm({ productId }: { productId: string }) {
     <form
       onSubmit={handleSubmit}
       aria-busy={state === "submitting"}
-      className="border border-gray-800 rounded-lg p-4 bg-[#111] flex flex-col gap-3"
+      className="border border-gray-800 rounded-lg p-4 bg-panel flex flex-col gap-3"
     >
       <div className="text-[10px] uppercase tracking-wider text-gray-400">Your rating</div>
       <StarRatingInput value={rating} onChange={setRating} />
@@ -71,7 +71,7 @@ export default function ReviewForm({ productId }: { productId: string }) {
         onChange={(e) => setReviewerName(e.target.value)}
         placeholder="Name (optional)"
         maxLength={80}
-        className="min-h-11 bg-[#0a0a0a] border border-gray-700 rounded px-3 py-2 text-sm text-white placeholder:text-gray-500 focus:outline-none focus:border-[#a3e635]"
+        className="min-h-11 bg-ground border border-gray-700 rounded px-3 py-2 text-sm text-white placeholder:text-gray-500 focus:outline-none focus:border-[#a3e635]"
       />
 
       <textarea
@@ -81,7 +81,7 @@ export default function ReviewForm({ productId }: { productId: string }) {
         placeholder="Share your experience (optional)"
         maxLength={2000}
         rows={3}
-        className="bg-[#0a0a0a] border border-gray-700 rounded px-3 py-2 text-sm text-white placeholder:text-gray-500 focus:outline-none focus:border-[#a3e635] resize-none"
+        className="bg-ground border border-gray-700 rounded px-3 py-2 text-sm text-white placeholder:text-gray-500 focus:outline-none focus:border-[#a3e635] resize-none"
       />
 
       {/* Honeypot: hidden from real users, left off-screen rather than display:none */}

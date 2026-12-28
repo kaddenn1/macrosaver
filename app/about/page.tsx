@@ -56,7 +56,7 @@ export default function AboutPage() {
           <h2 className="text-xl font-bold text-white">How the numbers are calculated</h2>
           <dl className="space-y-3">
             {formulas.map(([term, definition]) => (
-              <div key={term} className="rounded-lg border border-gray-800 bg-[#111] p-4">
+              <div key={term} className="rounded-lg border border-gray-800 bg-panel p-4">
                 <dt className="font-bold text-white">{term}</dt>
                 <dd className="mt-1 text-sm text-gray-400">{definition}</dd>
               </div>

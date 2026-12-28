@@ -214,7 +214,7 @@ export default function CompareTable() {
             </caption>
             <thead>
               <tr>
-                <th scope="col" className="w-[140px] bg-[#0a0a0a] p-3 text-xs text-gray-300">
+                <th scope="col" className="w-[140px] bg-ground p-3 text-xs text-gray-300">
                   Metric
                 </th>
           {selectedProducts.map((p) => {
@@ -224,7 +224,7 @@ export default function CompareTable() {
               <th
                 key={p.id}
                 scope="col"
-                className="relative min-w-[180px] bg-[#111] p-3 text-center align-top font-normal"
+                className="relative min-w-[180px] bg-panel p-3 text-center align-top font-normal"
               >
                 <button
                   type="button"
@@ -280,7 +280,7 @@ export default function CompareTable() {
               <tr key={row.label}>
                 <th
                   scope="row"
-                  className="bg-[#0a0a0a] p-3 text-[10px] font-bold text-gray-300 uppercase tracking-wider"
+                  className="bg-ground p-3 text-[10px] font-bold text-gray-300 uppercase tracking-wider"
                 >
                   {row.label}
                 </th>
@@ -291,7 +291,7 @@ export default function CompareTable() {
                     <td
                       key={`${row.label}-${p.id}`}
                       className={`p-3 text-center text-sm ${
-                        isHighlighted ? "bg-[#111]" : "bg-[#0d0d0d]"
+                        isHighlighted ? "bg-panel" : "bg-ground"
                       } ${isHighlighted ? `font-black ${theme.text}` : "text-gray-300"}`}
                     >
                       {row.render(p)}

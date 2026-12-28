@@ -78,7 +78,7 @@ export default function PrivacyPolicy() {
           </p>
         </section>
 
-        <section className="rounded-lg border border-amber-400/30 bg-[#111] p-5">
+        <section className="rounded-lg border border-amber-400/30 bg-panel p-5">
           <h2 className="text-xl font-bold text-amber-300">Affiliate links and third parties</h2>
           <p className="mt-3 leading-relaxed text-gray-300">
             {AMAZON_ASSOCIATE_ACTIVE && "As an Amazon Associate I earn from qualifying purchases. "}

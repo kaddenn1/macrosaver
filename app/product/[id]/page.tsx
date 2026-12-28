@@ -22,6 +22,7 @@ import { getReviewSummary } from "@/lib/reviews";
 import ProductReviews from "@/components/ProductReviews";
 import CompareButton from "@/components/CompareButton";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import LabelPanel from "@/components/LabelPanel";
 import ProductVariantSelector from "@/components/ProductVariantSelector";
 import { getGuideByCategory } from "@/lib/guides";
 import { RECIPES } from "@/lib/recipes";
@@ -127,6 +128,26 @@ export default async function ProductPage({
   const guide = getGuideByCategory(product.category);
   const featuredInRecipes = RECIPES.filter((r) => r.featuredProductId === product.id);
 
+  const facts = product.nutrition;
+  const labelRows = [
+    { name: "Serving size", value: facts.servingSize },
+    { name: "Servings per container", value: String(product.servings) },
+    { name: "Calories", value: facts.calories?.toString() },
+    { name: "Total Fat", value: facts.fatGrams !== undefined ? `${facts.fatGrams}g` : undefined },
+    { name: "Sodium", value: facts.sodiumMilligrams !== undefined ? `${facts.sodiumMilligrams}mg` : undefined },
+    { name: "Total Carbohydrate", value: facts.carbsGrams !== undefined ? `${facts.carbsGrams}g` : undefined },
+    { name: "Sugars", value: facts.sugarGrams !== undefined ? `${facts.sugarGrams}g` : undefined },
+    { name: "Protein", value: `${facts.proteinGrams}g` },
+    { name: "Creatine", value: facts.creatineGrams !== undefined ? `${facts.creatineGrams}g` : undefined },
+    { name: "Caffeine", value: facts.caffeineMilligrams !== undefined ? `${facts.caffeineMilligrams}mg` : undefined },
+  ].filter((row): row is { name: string; value: string } => row.value !== undefined);
+  /** Beside the details on wide screens, below them on phones. */
+  const nutritionLabel = (
+    <>
+      <LabelPanel title="Nutrition Facts" rows={labelRows} />
+      {product.nutritionNote && <p className="mt-3 text-sm text-gray-400">{product.nutritionNote}</p>}
+    </>
+  );
   const availableOffers = product.offers.filter((offer) => offer.inStock !== false);
 
   const breadcrumbJsonLd = {
@@ -212,7 +233,7 @@ export default async function ProductPage({
                 extras={product.image ? labelPhotos : labelPhotos.slice(1)}
               />
             ) : (
-              <div className="h-72 bg-[#111] border border-gray-800 rounded-xl flex items-center justify-center relative overflow-hidden">
+              <div className="h-72 bg-panel border border-gray-800 rounded-xl flex items-center justify-center relative overflow-hidden">
                 <div className="text-center opacity-50">
                   <div className={`w-10 h-12 mx-auto mb-2 border-2 rounded-sm ${theme.border}`}>
                     <div className="w-full h-2 border-b-2 bg-gray-800 border-inherit rounded-t-sm" />
@@ -223,6 +244,7 @@ export default async function ProductPage({
                 </div>
               </div>
             )}
+            {servingMetricsApply && <div className="mt-6 hidden lg:block">{nutritionLabel}</div>}
           </div>
 
           {/* Main details */}
@@ -239,7 +261,7 @@ export default async function ProductPage({
             {overview && (
               <section
                 aria-labelledby="quick-verdict-heading"
-                className="mb-5 rounded-xl border border-gray-800 bg-[#111] p-4"
+                className="mb-5 rounded-xl border border-gray-800 bg-panel p-4"
               >
                 <h2
                   id="quick-verdict-heading"
@@ -341,53 +363,12 @@ export default async function ProductPage({
 
             {/* Nutrition facts */}
             {servingMetricsApply && (
-              <div className="mb-8">
-                <h2 className="text-sm font-bold uppercase tracking-widest text-white mb-3">
-                  Nutrition Facts
-                </h2>
-                {product.nutritionNote && (
-                  <p className="text-xs text-gray-400 mb-3">{product.nutritionNote}</p>
-                )}
-                <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 text-sm">
-                  <div className="bg-[#111] border border-gray-800 rounded-lg px-3 py-2">
-                    <div className="text-[10px] text-gray-400 uppercase">Servings</div>
-                    <div className="font-bold text-white">{product.servings}</div>
-                  </div>
-                  {product.nutrition.servingSize && (
-                    <div className="bg-[#111] border border-gray-800 rounded-lg px-3 py-2">
-                      <div className="text-[10px] text-gray-400 uppercase">Serving Size</div>
-                      <div className="font-bold text-white">{product.nutrition.servingSize}</div>
-                    </div>
-                  )}
-                  {product.nutrition.calories !== undefined && (
-                    <div className="bg-[#111] border border-gray-800 rounded-lg px-3 py-2">
-                      <div className="text-[10px] text-gray-400 uppercase">Calories</div>
-                      <div className="font-bold text-white">{product.nutrition.calories}</div>
-                    </div>
-                  )}
-                  <div className="bg-[#111] border border-gray-800 rounded-lg px-3 py-2">
-                    <div className="text-[10px] text-gray-400 uppercase">Protein</div>
-                    <div className="font-bold text-white">{product.nutrition.proteinGrams}g</div>
-                  </div>
-                  {product.nutrition.carbsGrams !== undefined && (
-                    <div className="bg-[#111] border border-gray-800 rounded-lg px-3 py-2">
-                      <div className="text-[10px] text-gray-400 uppercase">Carbs</div>
-                      <div className="font-bold text-white">{product.nutrition.carbsGrams}g</div>
-                    </div>
-                  )}
-                  {product.nutrition.sugarGrams !== undefined && (
-                    <div className="bg-[#111] border border-gray-800 rounded-lg px-3 py-2">
-                      <div className="text-[10px] text-gray-400 uppercase">Sugar</div>
-                      <div className="font-bold text-white">{product.nutrition.sugarGrams}g</div>
-                    </div>
-                  )}
-                </div>
-              </div>
+              <div className="mb-8 max-w-sm lg:hidden">{nutritionLabel}</div>
             )}
 
             {ingredientInfo && (
               <div className="mb-8">
-                <h2 className="text-sm font-bold uppercase tracking-widest text-white mb-3">
+                <h2 className="text-xl font-black text-white mb-3">
                   Ingredients
                 </h2>
                 <p className="text-sm text-gray-300 leading-relaxed">{ingredientInfo.ingredients}</p>
@@ -402,7 +383,7 @@ export default async function ProductPage({
 
             {overview && (
               <div className="mb-8">
-                <h2 className="text-sm font-bold uppercase tracking-widest text-white mb-3">
+                <h2 className="text-xl font-black text-white mb-3">
                   Best For &amp; Trade-offs
                 </h2>
                 <p className="text-sm text-gray-300 leading-relaxed mb-4">
@@ -464,7 +445,7 @@ export default async function ProductPage({
                 </div>
               ) : (
                 <>
-                  <h2 className="text-sm font-bold uppercase tracking-widest text-white mb-3">
+                  <h2 className="text-xl font-black text-white mb-3">
                     Where to Buy
                   </h2>
 
@@ -475,7 +456,7 @@ export default async function ProductPage({
                         href={offer.url}
                         target="_blank"
                         rel="nofollow sponsored noopener"
-                        className="flex items-center justify-between gap-3 px-4 py-3 rounded-lg border border-gray-800 bg-[#0d0d0d] hover:border-gray-600 transition-colors"
+                        className="flex items-center justify-between gap-3 px-4 py-3 rounded-lg border border-gray-800 bg-ground hover:border-gray-600 transition-colors"
                       >
                         <span className="text-sm font-bold text-white">
                           {offer.retailer}
@@ -523,7 +504,7 @@ export default async function ProductPage({
 
         {featuredInRecipes.length > 0 && (
           <div className="mt-12 border-t border-gray-800 pt-8">
-            <h2 className="text-sm font-bold uppercase tracking-widest text-white mb-4">
+            <h2 className="text-xl font-black text-white mb-4">
               Featured In These Recipes
             </h2>
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
@@ -531,7 +512,7 @@ export default async function ProductPage({
                 <Link
                   key={recipe.slug}
                   href={`/recipes/${recipe.slug}`}
-                  className="block bg-[#111] border border-gray-800 rounded-lg p-3 hover:border-gray-600 transition-colors"
+                  className="block bg-panel border border-gray-800 rounded-lg p-3 hover:border-gray-600 transition-colors"
                 >
                   <div className="h-24 flex items-center justify-center mb-2 relative overflow-hidden rounded">
                     {recipe.image ? (
@@ -557,7 +538,7 @@ export default async function ProductPage({
 
         {relatedProducts.length > 0 && (
           <div className="mt-12 border-t border-gray-800 pt-8">
-            <h2 className="text-sm font-bold uppercase tracking-widest text-white mb-4">
+            <h2 className="text-xl font-black text-white mb-4">
               You Might Also Like
             </h2>
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
@@ -568,7 +549,7 @@ export default async function ProductPage({
                   <Link
                     key={related.id}
                     href={`/product/${related.id}`}
-                    className="block bg-[#111] border border-gray-800 rounded-lg p-3 hover:border-gray-600 transition-colors"
+                    className="block bg-panel border border-gray-800 rounded-lg p-3 hover:border-gray-600 transition-colors"
                   >
                     <div className="h-24 flex items-center justify-center mb-2">
                       {related.image ? (

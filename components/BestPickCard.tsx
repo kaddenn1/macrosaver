@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import LabelPanel from "@/components/LabelPanel";
 import RetailerClickButton from "@/components/RetailerClickButton";
 import { products } from "@/data/products";
 import type { NutritionFacts, Product } from "@/data/types";
@@ -27,6 +28,8 @@ export function readStat(product: Product, stat: PickStat): { value: string; lab
   return value === undefined ? null : { value: `${value}${unit}`, label };
 }
 
+export const capitalize = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
+
 function getOtherFlavors(product: Product): string[] {
   const family = getProductFamilyKey(product);
   const own = extractFlavor(product.name);
@@ -42,53 +45,42 @@ export default function BestPickCard({ pick, sectionId }: { pick: BestPick; sect
   if (!product) return null;
 
   const headline = pick.headlineFact ?? readStat(product, pick.headline);
-  const facts = [
-    ...pick.stats
-      .map((stat) => readStat(product, stat))
-      .filter((s) => s !== null)
-      .map((s) => `${s.value} ${s.label}`),
-    ...(pick.extraFacts ?? []),
-  ];
+  const rows = pick.stats
+    .map((stat) => readStat(product, stat))
+    .filter((s) => s !== null)
+    .map((s) => ({ name: capitalize(s.label), value: s.value }));
   const offer = product.offers.find((o) => o.inStock !== false);
   const flavors = pick.showFlavors ? getOtherFlavors(product) : [];
 
   return (
-    <article className="flex h-full flex-col overflow-hidden rounded-xl border border-gray-800 bg-[#111]">
-      <h3 className="bg-[#a3e635] px-5 py-2 text-sm font-black text-black">{pick.award}</h3>
+    <article className="flex h-full flex-col bg-panel">
+      <div className="relative h-52 bg-white">
+        {product.image && (
+          <Image
+            src={product.image}
+            alt=""
+            fill
+            className={pick.cropPhoto ? "object-cover" : "object-contain p-4"}
+            sizes="(max-width: 768px) 100vw, 400px"
+          />
+        )}
+        <h3 className="absolute left-0 top-0 bg-[#a3e635] px-3 py-1.5 text-sm font-extrabold text-black">
+          {pick.award}
+        </h3>
+      </div>
+      <LabelPanel
+        headline={headline && { name: capitalize(headline.label), value: headline.value }}
+        rows={rows}
+      />
 
       <div className="flex flex-1 flex-col p-5">
-        <div className="flex items-center gap-4">
-          <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-lg bg-white">
-            {product.image && (
-              <Image
-                src={product.image}
-                alt=""
-                fill
-                className={pick.cropPhoto ? "object-cover" : "object-contain p-2"}
-                sizes="224px"
-              />
-            )}
-          </div>
-          {headline && (
-            <p className="leading-none">
-              <span className="block text-5xl font-black tabular-nums text-white">{headline.value}</span>
-              <span className="mt-2 block text-base font-bold text-gray-300">{headline.label}</span>
-            </p>
-          )}
-        </div>
-
-        <p className="mt-5 text-lg font-bold leading-snug text-white">
+        <p className="text-xl font-extrabold leading-snug text-white">
           <Link href={`/product/${product.id}`} className="hover:text-[#a3e635]">
             {pick.name}
           </Link>
         </p>
         <p className="text-sm text-gray-400">{pick.version}</p>
-
-        <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm font-bold text-gray-200">
-          {facts.map((fact) => (
-            <li key={fact}>{fact}</li>
-          ))}
-        </ul>
+        {pick.extraFacts && <p className="mt-2 text-sm font-bold text-gray-200">{pick.extraFacts.join(", ")}</p>}
 
         <dl className="mt-4 space-y-3 text-sm leading-relaxed text-gray-300">
           <div>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Champions from "@/components/Champions";
-import HomeFrontPage from "@/components/HomeFrontPage";
+import HomeFrontPage, { PROTEIN_CHOICES } from "@/components/HomeFrontPage";
 import SearchBar from "@/components/SearchBar";
 import { BEST_PICK_SECTIONS } from "@/lib/best-picks";
 import { parseCatalogQuery } from "@/lib/catalog-query";
@@ -39,36 +39,36 @@ export default async function Home({ searchParams }: { searchParams: HomeSearchP
 
   return (
     <main className="min-h-screen font-sans text-gray-100">
-      <div className="mx-auto w-full max-w-[1300px] px-4 pb-24 sm:px-6 lg:px-8">
-        <nav aria-label="Popular picks" className="border-b border-gray-800">
-          <ul className="flex gap-6 overflow-x-auto whitespace-nowrap py-1 [scrollbar-width:none]">
-            {BEST_PICK_SECTIONS.map((section) => (
-              <li key={section.id}>
-                <Link
-                  href={`/best#${section.id}`}
-                  className="block py-3 text-sm font-bold text-gray-300 hover:text-[#a3e635]"
-                >
-                  {section.title}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </nav>
-
-        {/* The search box stays in the same place in both views so typing never loses focus. */}
-        <div className="flex flex-col justify-between gap-4 py-7 sm:flex-row sm:items-center">
-          <h1 className="text-xl font-black tracking-tight text-white sm:text-2xl">
-            {hasListingIntent ? "Search results" : "The best supplements, picked by the label"}
-          </h1>
-          <SearchBar />
-        </div>
-
+      {/* The search box stays in the same place in both views so typing never loses focus. */}
+      <div className="mx-auto flex w-full max-w-[1300px] flex-col justify-between gap-3 px-4 py-4 sm:px-6 lg:flex-row lg:items-center lg:gap-8 lg:px-8">
         {hasListingIntent ? (
-          <Champions searchParams={resolvedSearchParams} title="Matching products" paginationPath="/" />
+          <h1 className="text-2xl font-black tracking-tight text-white">Search results</h1>
         ) : (
-          <HomeFrontPage />
+          <nav aria-label="More picks" className="min-w-0">
+            <ul className="flex gap-6 overflow-x-auto whitespace-nowrap [scrollbar-width:none]">
+              {BEST_PICK_SECTIONS.filter((section) => !PROTEIN_CHOICES.includes(section.id)).map((section) => (
+                <li key={section.id}>
+                  <Link
+                    href={`/best#${section.id}`}
+                    className="block py-3 text-sm font-bold text-gray-300 hover:text-[#a3e635]"
+                  >
+                    {section.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
         )}
+        <SearchBar />
       </div>
+
+      {hasListingIntent ? (
+        <div className="mx-auto w-full max-w-[1300px] px-4 pb-24 pt-4 sm:px-6 lg:px-8">
+          <Champions searchParams={resolvedSearchParams} title="Matching products" paginationPath="/" />
+        </div>
+      ) : (
+        <HomeFrontPage />
+      )}
     </main>
   );
 }

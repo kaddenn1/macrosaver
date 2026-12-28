@@ -12,7 +12,7 @@ export default function ProductReviews({
 }) {
   return (
     <div className="mt-12 border-t border-gray-800 pt-8">
-      <h2 className="text-sm font-bold uppercase tracking-widest text-white mb-4">
+      <h2 className="text-xl font-black text-white mb-4">
         MacroSaver Community Reviews
       </h2>
       <p className="text-xs text-gray-500 mb-4 -mt-3">

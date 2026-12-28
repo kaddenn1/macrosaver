@@ -64,7 +64,7 @@ export default function FilterDrawer({
         aria-haspopup="dialog"
         aria-expanded={isOpen}
         aria-controls="mobile-product-filters"
-        className="mb-6 flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-gray-700 bg-[#111] py-3 text-sm font-bold uppercase tracking-widest text-white shadow-lg transition-colors hover:bg-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a3e635] lg:hidden"
+        className="mb-6 flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-gray-700 bg-panel py-3 text-sm font-bold uppercase tracking-widest text-white shadow-lg transition-colors hover:bg-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a3e635] lg:hidden"
       >
         <svg aria-hidden="true" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" /></svg>
         Filter & Refine
@@ -89,7 +89,7 @@ export default function FilterDrawer({
         aria-modal={isOpen ? "true" : undefined}
         aria-labelledby={isOpen ? "mobile-product-filters-title" : undefined}
         className={`
-        fixed inset-y-0 left-0 z-50 w-[85vw] max-w-[320px] bg-[#0a0a0a] border-r border-gray-800 p-6 transform transition-transform duration-300 ease-in-out overflow-y-auto shadow-2xl
+        fixed inset-y-0 left-0 z-50 w-[85vw] max-w-[320px] bg-ground border-r border-gray-800 p-6 transform transition-transform duration-300 ease-in-out overflow-y-auto shadow-2xl
         lg:relative lg:transform-none lg:translate-x-0 lg:w-full lg:p-0 lg:border-none lg:bg-transparent lg:z-auto lg:overflow-visible lg:shadow-none
         ${isOpen ? "translate-x-0" : "-translate-x-full"}
       `}>
@@ -102,7 +102,7 @@ export default function FilterDrawer({
             type="button"
             onClick={() => setIsOpen(false)}
             aria-label="Close product filters"
-            className="w-11 h-11 flex items-center justify-center bg-[#111] border border-gray-800 rounded text-gray-400 hover:text-white transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a3e635]"
+            className="w-11 h-11 flex items-center justify-center bg-panel border border-gray-800 rounded text-gray-400 hover:text-white transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a3e635]"
           >
             <span aria-hidden="true">✕</span>
           </button>

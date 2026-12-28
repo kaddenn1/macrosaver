@@ -25,7 +25,7 @@ export default function QuickPicks({ slug }: { slug: string }) {
         {picks.map(({ pick, product }) => {
           const offer = product.offers.find((o) => o.inStock !== false);
           return (
-            <div key={product.id} className="bg-[#111] border border-gray-800 rounded-xl p-4">
+            <div key={product.id} className="bg-panel border border-gray-800 rounded-xl p-4">
               <div className="text-[10px] font-bold uppercase tracking-wider text-[#a3e635]">
                 {product.brand}
               </div>

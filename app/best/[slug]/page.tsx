@@ -109,7 +109,7 @@ function ArticleShell({
           >
             ← Shop {categoryLabel}
           </Link>
-          <h1 className="text-3xl font-black text-[#a3e635] tracking-tight uppercase mt-3">{title}</h1>
+          <h1 className="text-4xl font-black text-white tracking-tight mt-3">{title}</h1>
           <p className="text-gray-400 text-sm mt-3 leading-relaxed">{intro}</p>
           {guide && (
             <p className="text-gray-500 text-xs mt-3">
@@ -153,12 +153,12 @@ function ProductRow({
   const caloriesPerGramProtein = getCaloriesPerGramProtein(product);
 
   return (
-    <div className="group flex items-center gap-4 bg-[#111] border border-gray-800 hover:border-[#a3e635] rounded-xl p-4 transition-all duration-300">
+    <div className="group flex items-center gap-4 bg-panel border border-gray-800 hover:border-[#a3e635] rounded-xl p-4 transition-all duration-300">
       {rank !== undefined && (
         <div className="text-lg font-black text-gray-600 w-6 text-center shrink-0">{rank}</div>
       )}
       <Link href={`/product/${product.id}`} className="flex flex-1 min-w-0 items-center gap-4">
-        <div className="w-14 h-14 shrink-0 bg-[#0a0a0a] border border-gray-800 rounded-lg relative overflow-hidden">
+        <div className="w-14 h-14 shrink-0 bg-ground border border-gray-800 rounded-lg relative overflow-hidden">
           {product.image && (
             <Image src={product.image} alt={product.name} fill className="object-contain p-1.5" sizes="56px" />
           )}
@@ -236,7 +236,7 @@ function RankedListArticle({ article, slug }: { article: BestValueArticle; slug:
             </h2>
             <dl className="grid grid-cols-1 sm:grid-cols-3 gap-3">
               {article.decisionGuide.map((item) => (
-                <div key={item.label} className="bg-[#111] border border-gray-800 rounded-xl p-4">
+                <div key={item.label} className="bg-panel border border-gray-800 rounded-xl p-4">
                   <dt className="text-xs font-black uppercase tracking-wider text-[#a3e635]">
                     {item.label}
                   </dt>
@@ -277,7 +277,7 @@ function RankedListArticle({ article, slug }: { article: BestValueArticle; slug:
             </h2>
             <div className="flex flex-col gap-3">
               {article.faqs.map((faq) => (
-                <details key={faq.question} className="bg-[#111] border border-gray-800 rounded-xl p-4">
+                <details key={faq.question} className="bg-panel border border-gray-800 rounded-xl p-4">
                   <summary className="cursor-pointer text-sm font-bold text-white">{faq.question}</summary>
                   <p className="text-sm text-gray-400 leading-relaxed mt-3">{faq.answer}</p>
                 </details>
@@ -299,13 +299,13 @@ function BrandColumn({ stats, metricLabel, metricFormat }: { stats: BrandStats; 
     <div>
       <h2 className="text-lg font-bold text-white mb-3">{stats.brand}</h2>
       <div className="grid grid-cols-2 gap-3 mb-4 text-xs">
-        <div className="bg-[#111] border border-gray-800 rounded-lg px-3 py-2">
+        <div className="bg-panel border border-gray-800 rounded-lg px-3 py-2">
           <div className="text-[10px] text-gray-400 uppercase">Avg Protein / g Serving</div>
           <div className="font-bold text-white">
             {stats.avgProteinConcentration !== null ? stats.avgProteinConcentration.toFixed(2) : "—"}
           </div>
         </div>
-        <div className="bg-[#111] border border-gray-800 rounded-lg px-3 py-2">
+        <div className="bg-panel border border-gray-800 rounded-lg px-3 py-2">
           <div className="text-[10px] text-gray-400 uppercase">Best Protein / g Serving</div>
           <div className="font-bold text-white">
             {stats.bestProteinConcentration !== null ? stats.bestProteinConcentration.value.toFixed(2) : "—"}

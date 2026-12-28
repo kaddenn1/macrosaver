@@ -29,7 +29,7 @@ function ChoiceButton({
         className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-full border transition-colors ${
           checked
             ? "border-[#a3e635] bg-[#a3e635]"
-            : "border-gray-600 bg-[#111] group-hover:border-gray-400"
+            : "border-gray-600 bg-panel group-hover:border-gray-400"
         }`}
       >
         {checked && <span className="h-1.5 w-1.5 rounded-full bg-black" />}

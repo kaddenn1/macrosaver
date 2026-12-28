@@ -42,7 +42,7 @@ export default function Navbar() {
         </Link>
 
         {/* NAVIGATION LINKS - DESKTOP ONLY */}
-        <nav className="hidden items-center gap-3 whitespace-nowrap text-[11px] font-bold text-neutral-400 xl:flex">
+        <nav className="hidden items-center gap-3 whitespace-nowrap text-xs font-bold text-neutral-400 xl:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}

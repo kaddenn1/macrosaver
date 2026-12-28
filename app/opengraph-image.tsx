@@ -16,7 +16,7 @@ export default function Image() {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          backgroundColor: "#0a0a0a",
+          backgroundColor: "#10190d",
         }}
       >
         <div style={{ display: "flex", fontSize: 120, fontWeight: 900, letterSpacing: -2 }}>

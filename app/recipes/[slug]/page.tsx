@@ -156,7 +156,7 @@ export default async function RecipePage({
             </Link>
 
             {recipe.image && (
-              <div className="w-full aspect-[3/2] mt-4 bg-[#0a0a0a] border border-gray-800 rounded-xl relative overflow-hidden">
+              <div className="w-full aspect-[3/2] mt-4 bg-ground border border-gray-800 rounded-xl relative overflow-hidden">
                 <Image
                   src={recipe.image}
                   alt={`Finished ${recipe.title}`}
@@ -168,7 +168,7 @@ export default async function RecipePage({
               </div>
             )}
 
-            <h1 className="text-3xl font-black text-[#a3e635] tracking-tight uppercase mt-4">
+            <h1 className="text-4xl font-black text-white tracking-tight mt-4">
               {recipe.title}
             </h1>
             <p className="text-gray-400 text-sm mt-2 leading-relaxed">
@@ -176,7 +176,7 @@ export default async function RecipePage({
             </p>
 
             {recipe.bariatricFocused && (
-              <div className="mt-4 flex items-start gap-3 bg-[#111] border border-[#a3e635]/30 rounded-lg p-3">
+              <div className="mt-4 flex items-start gap-3 bg-panel border border-[#a3e635]/30 rounded-lg p-3">
                 <div className="shrink-0 bg-[#a3e635] text-black text-[10px] font-black uppercase tracking-wider px-2 py-1 rounded-full">
                   Bariatric-Focused Note
                 </div>
@@ -227,7 +227,7 @@ export default async function RecipePage({
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-10 pb-10">
             <div className="sm:col-span-1">
-              <h2 className="text-sm font-bold uppercase tracking-widest text-white mb-4">
+              <h2 className="text-xl font-black text-white mb-4">
                 Ingredients
               </h2>
               <ul className="space-y-2">
@@ -241,7 +241,7 @@ export default async function RecipePage({
             </div>
 
             <div className="sm:col-span-2">
-              <h2 className="text-sm font-bold uppercase tracking-widest text-white mb-4">
+              <h2 className="text-xl font-black text-white mb-4">
                 Instructions
               </h2>
               <ol className="space-y-4">
@@ -256,7 +256,7 @@ export default async function RecipePage({
           </div>
 
           <div className="border-t border-gray-800 pt-6 pb-8">
-            <h2 className="text-sm font-bold uppercase tracking-widest text-white mb-2">
+            <h2 className="text-xl font-black text-white mb-2">
               Tip
             </h2>
             <p className="text-sm text-gray-400 leading-relaxed">{recipe.tip}</p>
@@ -265,7 +265,7 @@ export default async function RecipePage({
           {featuredProduct && (
             <div className="pb-16">
               <div className="flex items-center justify-between mb-4">
-                <h2 className="text-sm font-bold uppercase tracking-widest text-white">
+                <h2 className="text-xl font-black text-white">
                   Made With
                 </h2>
                 {guide && (
@@ -322,9 +322,9 @@ function RecipeProductPick({
   return (
     <Link
       href={`/product/${product.id}`}
-      className="group flex items-center gap-4 bg-[#111] border border-gray-800 hover:border-[#a3e635] rounded-xl p-4 transition-all duration-300"
+      className="group flex items-center gap-4 bg-panel border border-gray-800 hover:border-[#a3e635] rounded-xl p-4 transition-all duration-300"
     >
-      <div className="w-16 h-16 shrink-0 bg-[#0a0a0a] border border-gray-800 rounded-lg relative overflow-hidden">
+      <div className="w-16 h-16 shrink-0 bg-ground border border-gray-800 rounded-lg relative overflow-hidden">
         {product.image && (
           <Image
             src={product.image}

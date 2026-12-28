@@ -239,7 +239,6 @@ export const PRODUCT_OVERVIEWS: ProductOverview[] = [
       "Unflavored, so it doesn't change the taste of what you mix it into",
     ],
     cons: [
-      "Single retailer offer",
       "We don't carry a full calorie/fat breakdown for this product in our nutrition panel — check the label directly",
     ],
   },
@@ -268,7 +267,6 @@ export const PRODUCT_OVERVIEWS: ProductOverview[] = [
     ],
     cons: [
       "Not a complete protein source — check with your care team if you're relying on it to hit a protein target",
-      "Single retailer offer",
     ],
     relatedBestValueSlug: "best-value-protein-powder-bariatric",
   },
@@ -283,7 +281,6 @@ export const PRODUCT_OVERVIEWS: ProductOverview[] = [
     ],
     cons: [
       "Same collagen limitation as the unflavored version — not a complete protein source",
-      "Single retailer offer",
     ],
     relatedBestValueSlug: "best-value-protein-powder-bariatric",
   },

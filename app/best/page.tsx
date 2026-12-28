@@ -65,7 +65,7 @@ export default function BestPicksPage() {
               <li key={section.id}>
                 <a
                   href={`#${section.id}`}
-                  className="block rounded-lg border border-gray-700 bg-[#111] px-4 py-2.5 text-sm font-bold text-gray-100 transition-colors hover:border-[#a3e635] hover:text-[#a3e635]"
+                  className="block rounded-lg border border-gray-700 bg-panel px-4 py-2.5 text-sm font-bold text-gray-100 transition-colors hover:border-[#a3e635] hover:text-[#a3e635]"
                 >
                   {section.title}
                 </a>

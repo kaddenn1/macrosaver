@@ -86,14 +86,14 @@ export default function CompareTray() {
       <div aria-hidden className="h-36 sm:h-[152px]" />
       <aside
         aria-label="Product comparison selection"
-        className="fixed inset-x-0 bottom-0 z-40 border-t border-gray-800 bg-[#0a0a0a]/95 backdrop-blur-md"
+        className="fixed inset-x-0 bottom-0 z-40 border-t border-gray-800 bg-ground/95 backdrop-blur-md"
       >
         <div className="mx-auto flex w-full max-w-[1200px] flex-wrap items-center gap-3 px-3 py-3 sm:flex-nowrap sm:gap-8 sm:px-6 sm:py-6">
           <div className="flex min-w-0 flex-1 items-center gap-2 overflow-x-auto sm:gap-4">
             {selectedProducts.map((product) => (
               <div
                 key={product.id}
-                className="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-md border border-gray-800 bg-[#111] sm:h-24 sm:w-24"
+                className="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-md border border-gray-800 bg-panel sm:h-24 sm:w-24"
               >
                 {product.image ? (
                   <Image

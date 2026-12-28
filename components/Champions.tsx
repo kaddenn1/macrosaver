@@ -3,13 +3,13 @@ import Image from "next/image";
 import { products } from "@/data/products";
 import {
   extractFlavor,
-  getCaloriesPerGramProtein,
-  getProteinConcentration,
   supportsServingMetrics,
 } from "@/lib/macrosaver-engine";
 import type { Product } from "@/data/types";
+import type { PickStat } from "@/lib/best-picks";
 import { getTheme } from "@/lib/theme";
 import { APPROVAL_BADGES } from "@/lib/approvals";
+import { capitalize, readStat } from "@/components/BestPickCard";
 import CompareButton from "@/components/CompareButton";
 import {
   applyCatalogQuery,
@@ -17,6 +17,25 @@ import {
   getCatalogQueryString,
   parseCatalogQuery,
 } from "@/lib/catalog-query";
+
+/** The number shoppers in each category look for first. */
+const LEAD_STAT: Record<string, PickStat> = {
+  creatine: "creatine",
+  "pre-workout": "caffeine",
+  electrolytes: "sodium",
+};
+
+/** Up to two label facts for a product card, skipping anything the label data doesn't have. */
+function getCardFacts(product: Product) {
+  if (!supportsServingMetrics(product)) return [];
+  const lead = LEAD_STAT[product.category] ?? "protein";
+  const stats: PickStat[] = [lead, "calories", "servings"];
+  return stats
+    .filter((stat) => stat !== "protein" || product.nutrition.proteinGrams > 0)
+    .map((stat) => readStat(product, stat))
+    .filter((fact) => fact !== null)
+    .slice(0, 2);
+}
 
 interface ChampionsProps {
   filterCategory?: string;
@@ -95,7 +114,7 @@ export default function Champions({
   return (
     <div className="w-full">
       <div className="mb-6 flex justify-between items-end border-b border-gray-800 pb-2">
-        <h2 className="text-xl font-bold text-white uppercase tracking-wide flex items-center gap-2">
+        <h2 className="text-xl font-black text-white flex items-center gap-2">
           {title}
           <span className="text-xs font-medium tracking-normal text-gray-400">
             ({limit && totalMatches > displayProducts.length
@@ -123,16 +142,13 @@ export default function Champions({
         )}
 
         {displayProducts.map((item) => {
-          const servingMetricsApply = supportsServingMetrics(item);
-          const hasProtein = servingMetricsApply && item.nutrition.proteinGrams > 0;
-          const proteinConcentration = hasProtein ? getProteinConcentration(item) : null;
-          const caloriesPerGramProtein = hasProtein ? getCaloriesPerGramProtein(item) : null;
+          const cardFacts = getCardFacts(item);
 
           const theme = getTheme(item.category);
 
           return (<div
               key={item.id}
-              className={`bg-[#111] border border-gray-800 rounded-xl overflow-hidden transition-all duration-300 group flex flex-col relative ${theme.hoverBorder} ${theme.glow}`}
+              className={`bg-panel border border-gray-800 rounded-xl overflow-hidden transition-all duration-300 group flex flex-col relative ${theme.hoverBorder} ${theme.glow}`}
             >
               <CompareButton productId={item.id} productName={item.name} />
 
@@ -141,7 +157,7 @@ export default function Champions({
                 className="flex flex-1 flex-col rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a3e635]"
                 aria-label={`View details for ${item.name}`}
               >
-              <div className="h-48 bg-[#0a0a0a] flex items-center justify-center border-b border-gray-800 relative">
+              <div className="h-48 bg-white flex items-center justify-center border-b border-gray-800 relative">
                 {item.image ? (
                   <Image
                     src={item.image}
@@ -181,29 +197,26 @@ export default function Champions({
                   {item.name}
                 </h3>
 
-                {servingMetricsApply && (
-                  <div className="mt-auto grid grid-cols-2 gap-2">
-                    <div>
-                      <div className="text-[10px] text-gray-400 uppercase tracking-wider mb-1">
-                        Protein Concentration
+                {cardFacts.length > 0 && (
+                  <dl className="mt-auto bg-white px-3 pb-1 text-black">
+                    {cardFacts.map((fact, index) => (
+                      <div
+                        key={fact.label}
+                        className={`flex items-baseline justify-between gap-2 py-1.5 ${
+                          index === 0 ? "border-t-[6px] border-black" : "border-t border-black/40"
+                        }`}
+                      >
+                        <dt className="text-sm font-bold">{capitalize(fact.label)}</dt>
+                        <dd className={`font-black tabular-nums ${index === 0 ? "text-2xl leading-none" : "text-sm"}`}>
+                          {fact.value}
+                        </dd>
                       </div>
-                      <div className={`text-lg font-black ${theme.text}`}>
-                        {proteinConcentration !== null ? `${proteinConcentration.toFixed(2)}g/g` : "—"}
-                      </div>
-                    </div>
-                    <div className="text-right">
-                      <div className="text-[10px] text-gray-400 uppercase tracking-wider mb-1">
-                        Cal / g Protein
-                      </div>
-                      <div className="text-lg font-black text-white">
-                        {caloriesPerGramProtein !== null ? caloriesPerGramProtein.toFixed(1) : "—"}
-                      </div>
-                    </div>
-                  </div>
+                    ))}
+                  </dl>
                 )}
 
-                <div className={`w-full mt-4 py-2 text-[11px] font-black uppercase tracking-widest text-black rounded transition-transform hover:scale-[1.02] flex items-center justify-center gap-2 ${theme.bg} ${theme.hoverBg}`}>
-                  View Details →
+                <div className={`w-full mt-4 py-2.5 text-sm font-extrabold text-black rounded transition-transform hover:scale-[1.02] flex items-center justify-center gap-2 ${theme.bg} ${theme.hoverBg}`}>
+                  See the full label
                 </div>
               </div>
               </Link>

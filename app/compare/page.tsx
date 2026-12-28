@@ -13,7 +13,7 @@ export default function ComparePage() {
   return (
     <main className="min-h-screen text-gray-100 font-sans">
       <div className="w-full max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-24">
-        <h1 className="text-3xl font-black text-[#a3e635] tracking-tight uppercase mb-1">
+        <h1 className="text-4xl font-black text-white tracking-tight mb-1">
           Compare Products
         </h1>
         <p className="text-gray-400 text-sm mb-8">

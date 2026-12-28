@@ -34,7 +34,7 @@ export async function generateMetadata({
   const displayTitle = CATEGORY_TITLES[slug];
 
   const title = `${displayTitle} Nutrition Comparison`;
-  const description = `Compare ${displayTitle.toLowerCase()} products by protein density, ingredients, and dietary fit on MacroSaver.`;
+  const description = `Compare ${displayTitle.toLowerCase()} products by nutrition facts, ingredients, and dietary fit on MacroSaver.`;
 
   return {
     title,
@@ -119,11 +119,11 @@ export default async function CategoryPage({
         <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: displayTitle }]} />
         <div className="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-6 border-b border-gray-800 pb-6">
           <div>
-            <h1 className="text-3xl font-black text-[#a3e635] tracking-tight uppercase">
+            <h1 className="text-4xl font-black text-white tracking-tight">
               {displayTitle}
             </h1>
             <p className="text-gray-400 text-sm mt-1">
-              Compare {displayTitle.toLowerCase()} by protein density, ingredients, and nutrition value.
+              Compare {displayTitle.toLowerCase()} by what’s on the label.
             </p>
           </div>
 
@@ -149,7 +149,7 @@ export default async function CategoryPage({
 
           {buyingGuide && (
             <div className="mt-12 border-t border-gray-800 pt-8">
-              <h2 className="text-sm font-bold uppercase tracking-widest text-white mb-3">
+              <h2 className="text-xl font-black text-white mb-3">
                 How We Rank {displayTitle}
               </h2>
               <p className="text-sm text-gray-400 leading-relaxed max-w-[750px]">

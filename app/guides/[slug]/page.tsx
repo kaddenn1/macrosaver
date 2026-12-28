@@ -104,7 +104,7 @@ export default async function GuidePage({
           >
             ← Shop {guide.categoryLabel}
           </Link>
-          <h1 className="text-3xl font-black text-[#a3e635] tracking-tight uppercase mt-3">
+          <h1 className="text-4xl font-black text-white tracking-tight mt-3">
             {guide.title}
           </h1>
           <p className="text-gray-400 text-sm mt-2 leading-relaxed">
@@ -127,7 +127,7 @@ export default async function GuidePage({
 
         {relatedArticles.length > 0 && (
           <div className="border-t border-gray-800 pt-8 pb-8">
-            <h2 className="text-sm font-bold uppercase tracking-widest text-white mb-4">
+            <h2 className="text-xl font-black text-white mb-4">
               Related Nutrition Comparisons
             </h2>
             <div className="flex flex-col gap-2">
@@ -145,7 +145,7 @@ export default async function GuidePage({
         )}
 
         <div className="border-t border-gray-800 pt-8 pb-16">
-          <h2 className="text-sm font-bold uppercase tracking-widest text-white mb-6">
+          <h2 className="text-xl font-black text-white mb-6">
             Frequently Asked Questions
           </h2>
           <div className="space-y-6">

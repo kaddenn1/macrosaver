@@ -56,12 +56,12 @@ export default function CompareButton({
       aria-pressed={selected}
       aria-label={`${selected ? "Remove" : "Add"} ${productName} ${selected ? "from" : "to"} compare`}
       title={title}
-      className={`absolute left-2 top-2 z-20 flex min-h-11 items-center gap-1 rounded border px-3 py-2 text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm transition-colors ${
+      className={`absolute left-2 top-2 z-20 flex min-h-11 items-center gap-1 rounded border px-3 py-2 text-[10px] font-bold uppercase tracking-wider transition-colors ${
         selected
           ? "bg-lime-500 border-lime-500 text-black"
           : disabled
           ? "bg-black/60 border-gray-700 text-gray-600 cursor-not-allowed"
-          : "bg-black/60 border-gray-700 text-gray-300 hover:border-lime-500 hover:text-lime-400"
+          : "bg-black border-gray-700 text-gray-300 hover:border-lime-500 hover:text-lime-400"
       }`}
     >
       <span

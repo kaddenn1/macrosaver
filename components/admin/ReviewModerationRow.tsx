@@ -22,7 +22,7 @@ export default function ReviewModerationRow({ review }: { review: PendingReview 
 
   if (status === "approved" || status === "rejected") {
     return (
-      <div className="border border-gray-800 rounded-lg p-4 bg-[#111] opacity-50">
+      <div className="border border-gray-800 rounded-lg p-4 bg-panel opacity-50">
         <span className="text-xs uppercase tracking-wider text-gray-400">
           {status === "approved" ? "Approved" : "Rejected"}
         </span>
@@ -31,7 +31,7 @@ export default function ReviewModerationRow({ review }: { review: PendingReview 
   }
 
   return (
-    <div className="border border-gray-800 rounded-lg p-4 bg-[#111] flex flex-col gap-2">
+    <div className="border border-gray-800 rounded-lg p-4 bg-panel flex flex-col gap-2">
       <div className="flex items-center justify-between">
         <span className="text-sm font-bold text-white">{review.productName}</span>
         <span className="text-[#a3e635] font-black">{review.rating} / 5</span>

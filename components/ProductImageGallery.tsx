@@ -17,7 +17,7 @@ export default function ProductImageGallery({ main, extras }: ProductImageGaller
 
   return (
     <>
-      <div className="h-72 bg-[#111] border border-gray-800 rounded-xl flex items-center justify-center relative overflow-hidden">
+      <div className="h-72 bg-panel border border-gray-800 rounded-xl flex items-center justify-center relative overflow-hidden">
         <ProductImageLightbox key={current.src} src={current.src} alt={current.alt} />
       </div>
       {extras.length > 0 && (
@@ -29,7 +29,7 @@ export default function ProductImageGallery({ main, extras }: ProductImageGaller
               onClick={() => setActive(index)}
               aria-label={index === 0 ? "Show product photo" : `Show label photo ${index}`}
               aria-pressed={index === active}
-              className={`relative w-16 h-16 bg-[#111] rounded-lg overflow-hidden border transition-colors ${
+              className={`relative w-16 h-16 bg-panel rounded-lg overflow-hidden border transition-colors ${
                 index === active ? "border-white" : "border-gray-800 hover:border-gray-500"
               }`}
             >

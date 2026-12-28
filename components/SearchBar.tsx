@@ -32,14 +32,14 @@ function SearchBarInner({ label }: { label: string }) {
   }, [pathname, router, searchParams, searchTerm, urlSearchTerm]);
 
   return (
-    <div className="relative w-full sm:w-[300px]">
+    <div className="relative w-full shrink-0 sm:w-[300px]">
       <input
         type="search"
         aria-label={label}
         placeholder={`${label}...`}
         value={searchTerm}
         onChange={(e) => setDraft({ value: e.target.value, source: urlSearchTerm })}
-        className="min-h-11 w-full bg-[#111] border border-gray-700 text-sm rounded-lg pl-4 pr-12 py-2.5 text-white focus:outline-none focus:border-[#a3e635] transition-all placeholder:text-gray-500 shadow-inner"
+        className="min-h-11 w-full bg-panel border border-gray-700 text-sm rounded-lg pl-4 pr-12 py-2.5 text-white focus:outline-none focus:border-[#a3e635] transition-all placeholder:text-gray-500 shadow-inner"
       />
 
       {/* The Clear "X" Button */}
@@ -65,7 +65,7 @@ export default function SearchBar({
   label?: string;
 }) {
   return (
-    <Suspense fallback={<div className="w-full sm:w-[300px] h-[42px] bg-[#111] border border-gray-800 rounded-lg" />}>
+    <Suspense fallback={<div className="w-full sm:w-[300px] h-[42px] bg-panel border border-gray-800 rounded-lg" />}>
       <SearchBarInner label={label} />
     </Suspense>
   );

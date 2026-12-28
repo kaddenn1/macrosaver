@@ -1,16 +1,44 @@
 @import "tailwindcss";
 
+/* Design system. The rules behind these values are in docs/design-system.md. */
+@theme inline {
+  --font-sans: var(--font-archivo), "Helvetica Neue", Arial, sans-serif;
+}
+
+@theme {
+  --color-ground: #10190d;
+  --color-panel: #18230f;
+
+  /* Neutrals lean green so they belong with the lime. */
+  --color-gray-100: #f1f5ec;
+  --color-gray-200: #e0e7d8;
+  --color-gray-300: #c6d0bc;
+  --color-gray-400: #a3af98;
+  --color-gray-500: #87937c;
+  --color-gray-600: #5d6a52;
+  --color-gray-700: #43503a;
+  --color-gray-800: #2d3a25;
+  --color-gray-900: #1c2716;
+
+  /* Labels have square corners, so the site does too. */
+  --radius-sm: 2px;
+  --radius-md: 2px;
+  --radius-lg: 3px;
+  --radius-xl: 4px;
+  --radius-2xl: 4px;
+}
+
 @layer base {
   :root {
-    --background: #0a0a0a;
+    --background: #10190d;
     --foreground: #f3f4f6;
 
     --primary: #a3e635;
     --primary-dark: #86c526;
 
-    --secondary: #111111;
+    --secondary: #18230f;
 
-    --border: #1f2937;
+    --border: #2d3a25;
 
     --radius: 14px;
   }
@@ -29,14 +57,14 @@
   body {
     background: var(--background);
     color: var(--foreground);
-    font-family:
-      Inter,
-      ui-sans-serif,
-      system-ui,
-      -apple-system,
-      BlinkMacSystemFont,
-      "Segoe UI",
-      sans-serif;
+    font-family: var(--font-sans);
+  }
+
+  /* Archivo's wider cut gives headlines the heavy look of label lettering. */
+  h1,
+  h2 {
+    font-stretch: 112%;
+    text-wrap: balance;
   }
 
   button {
@@ -68,18 +96,6 @@
   }
 }
 
-@keyframes blob-drift {
-  0%, 100% { transform: translate(0, 0) scale(1); }
-  33% { transform: translate(40px, -30px) scale(1.08); }
-  66% { transform: translate(-30px, 35px) scale(0.95); }
-}
-
-.animate-blob-drift {
-  animation-name: blob-drift;
-  animation-timing-function: ease-in-out;
-  animation-iteration-count: infinite;
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -92,9 +108,5 @@
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
-  }
-
-  .animate-blob-drift {
-    animation: none;
   }
 }

@@ -32,7 +32,7 @@ export default function ValueCalculator({ product }: { product: Product }) {
   if (!servingMetricsApply) return null;
 
   return (
-    <div className="mb-8 rounded-xl border border-gray-800 bg-[#111] p-4">
+    <div className="mb-8 rounded-xl border border-gray-800 bg-panel p-4">
       <h2 className="text-sm font-bold uppercase tracking-widest text-white mb-1">
         Value Calculator
       </h2>
@@ -53,7 +53,7 @@ export default function ValueCalculator({ product }: { product: Product }) {
         placeholder="0.00"
         value={priceInput}
         onChange={(event) => setPriceInput(event.target.value)}
-        className="w-full max-w-[160px] rounded border border-gray-700 bg-[#0a0a0a] px-3 py-2 text-sm text-white focus:outline-none focus:border-[#a3e635]"
+        className="w-full max-w-[160px] rounded border border-gray-700 bg-ground px-3 py-2 text-sm text-white focus:outline-none focus:border-[#a3e635]"
       />
 
       <div className={`mt-4 grid gap-4 ${hasProtein ? "grid-cols-3" : "grid-cols-1"}`}>

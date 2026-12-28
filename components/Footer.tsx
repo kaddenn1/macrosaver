@@ -7,7 +7,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="w-full bg-[#0a0a0a] border-t border-[#1a1a1a] py-8 px-4 mt-auto">
+    <footer className="w-full bg-ground border-t border-gray-800 py-8 px-4 mt-auto">
       <div className="max-w-6xl mx-auto flex flex-col items-center justify-center space-y-4">
 
         {/* Navigation Links / Brand */}
@@ -31,7 +31,7 @@ export default function Footer() {
         </p>
 
         {/* Mandatory Affiliate Disclosure */}
-        <div className="w-full max-w-2xl border-t border-[#151515] pt-4 mt-2">
+        <div className="w-full max-w-2xl border-t border-gray-800 pt-4 mt-2">
           <p className="text-[11px] text-gray-400 text-center leading-relaxed">
             <strong>Disclaimer:</strong>{" "}
             {AMAZON_ASSOCIATE_ACTIVE && "As an Amazon Associate I earn from qualifying purchases. "}

@@ -69,7 +69,7 @@ export default function ProductImageLightbox({ src, alt }: ProductImageLightboxP
             type="button"
             onClick={() => setOpen(false)}
             aria-label="Close enlarged product photo"
-            className="absolute top-4 right-4 sm:top-6 sm:right-6 w-10 h-10 flex items-center justify-center bg-[#111] border border-gray-700 rounded-full text-gray-300 hover:text-white hover:border-gray-500 transition-colors"
+            className="absolute top-4 right-4 sm:top-6 sm:right-6 w-10 h-10 flex items-center justify-center bg-panel border border-gray-700 rounded-full text-gray-300 hover:text-white hover:border-gray-500 transition-colors"
           >
             <svg aria-hidden="true" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />

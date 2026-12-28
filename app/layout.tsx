@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Archivo } from "next/font/google";
 import Script from "next/script";
 import SiteChrome from "@/components/SiteChrome";
 import { CompareProvider } from "@/components/CompareContext";
@@ -6,6 +7,9 @@ import { SITE_URL, SITE_NAME } from "@/lib/site";
 import { serializeJsonLd } from "@/lib/json-ld";
 import Analytics from "@/components/Analytics";
 import "./globals.css";
+
+/** Free under the SIL Open Font License. next/font serves it from our own domain. */
+const archivo = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--font-archivo", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -43,8 +47,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="dark">
-      <body className="relative bg-[#0a0a0a] text-gray-100 antialiased min-h-screen flex flex-col">
+    <html lang="en" className={`dark ${archivo.variable}`}>
+      <body className="relative bg-ground text-gray-100 antialiased min-h-screen flex flex-col">
         <a
           href="#main-content"
           className="fixed left-4 top-4 z-[100] -translate-y-24 rounded-md bg-lime-400 px-4 py-3 font-bold text-black shadow-lg transition-transform focus:translate-y-0"

@@ -1128,7 +1128,8 @@ export const products = [
     servings: 1,
     nutrition: { proteinGrams: 0 },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341216818053691060392224&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fsweet-sweat-jar%3Fvariant%3D42500071358664"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341216818053691060392224&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fsweet-sweat-jar%3Fvariant%3D42500071358664"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B00TDELNCS?tag=macrosaver02-20", asin: "B00TDELNCS" },
     ]
   },
   {
@@ -1219,7 +1220,8 @@ export const products = [
     servings: 1,
     nutrition: { proteinGrams: 0 },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534129868765032114237007&type=2&murl=https%3a%2f%2fstore.sportsresearch.com%2fproducts%2fsweet-sweat-bundle%3fvariant%3d37596790784200" }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534129868765032114237007&type=2&murl=https%3a%2f%2fstore.sportsresearch.com%2fproducts%2fsweet-sweat-bundle%3fvariant%3d37596790784200" },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B09RM4ZCX5?tag=macrosaver02-20", asin: "B09RM4ZCX5" },
     ]
   },
   {
@@ -1241,6 +1243,7 @@ export const products = [
     },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534129959949573030687149&type=2&murl=https%3a%2f%2fstore.sportsresearch.com%2fproducts%2fmct-oil-120-softgels%3fvariant%3d42500072505544"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B01LZGT0FL?tag=macrosaver02-20", asin: "B01LZGT0FL" },
     ]
   },
   {
@@ -1260,6 +1263,7 @@ export const products = [
     },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fwww.sportsresearch.com%2Fproducts%2Fwhey-protein-isolate-dutch-chocolate"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0CRGMRTFR?tag=macrosaver02-20", asin: "B0CRGMRTFR" },
     ]
   },
   {
@@ -1277,7 +1281,8 @@ export const products = [
       servingSize: "1 scoop (11g)",
     },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Forganic-collagen", inStock: false  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Forganic-collagen", inStock: false  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0C86RVNPS?tag=macrosaver02-20", asin: "B0C86RVNPS" },
     ]
   },
   {
@@ -1285,18 +1290,20 @@ export const products = [
     name: "Collagen Peptides, Dark Chocolate (22 oz)",
     brand: "Sports Research",
     category: "bariatric",
-    image: "/products/sports-research-collagen-peptides-naturally-flavored.png",
-    servings: 30,
-    // Sugar/sodium not confirmed.
+    image: "/products/sports-research-collagen-peptides-dark-chocolate.webp",
+    servings: 40,
+    // Sugar not listed on the label.
     nutrition: {
-      proteinGrams: 10,
+      proteinGrams: 11,
       calories: 50,
       carbsGrams: 2,
       fatGrams: 0.5,
-      servingSize: "1 scoop (15.7g)",
+      sodiumMilligrams: 210,
+      servingSize: "1 scoop (16g)",
     },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fcollagen-peptides-naturally-flavored"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fcollagen-peptides-naturally-flavored"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B07DX9Z25Q?tag=macrosaver02-20", asin: "B07DX9Z25Q" },
     ]
   },
   {
@@ -1308,7 +1315,8 @@ export const products = [
     servings: 30,
     nutrition: { proteinGrams: 8 },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fmulti-collagen-complex"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fmulti-collagen-complex"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B089N8LNWR?tag=macrosaver02-20", asin: "B089N8LNWR" },
     ]
   },
   {
@@ -1322,6 +1330,7 @@ export const products = [
     nutrition: { proteinGrams: 0, calories: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0 },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Firon-liposomal-vitamin-c"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GTWQ17XW?tag=macrosaver02-20", asin: "B0GTWQ17XW" },
     ]
   },
   {
@@ -1342,7 +1351,8 @@ export const products = [
       servingSize: "1 scoop (8g)",
     },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Forganic-fiber"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Forganic-fiber"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GQVJKJ7K?tag=macrosaver02-20", asin: "B0GQVJKJ7K" },
     ]
   },
   {
@@ -1355,6 +1365,7 @@ export const products = [
     nutrition: { proteinGrams: 0, calories: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0 },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fwomens-probiotics"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B09MCBPGCJ?tag=macrosaver02-20", asin: "B09MCBPGCJ" },
     ]
   },
   {
@@ -1375,7 +1386,8 @@ export const products = [
       servingSize: "1 tbsp (15mL)",
     },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fketo-c8-mct-oil"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fketo-c8-mct-oil"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B07BFJB4XD?tag=macrosaver02-20", asin: "B07BFJB4XD" },
     ]
   },
   {
@@ -1389,6 +1401,7 @@ export const products = [
     nutrition: { proteinGrams: 0, calories: 10, carbsGrams: 0, fatGrams: 0.5, sugarGrams: 0, sodiumMilligrams: 0 },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fmagnesium-oxide"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0CWS9SHFM?tag=macrosaver02-20", asin: "B0CWS9SHFM" },
     ]
   },
   {
@@ -1402,6 +1415,7 @@ export const products = [
     nutrition: { proteinGrams: 0, calories: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0, servingSize: "3 capsules" },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fmag-lt-with-magtein-magnesium-l-threonate"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0B336FCWC?tag=macrosaver02-20", asin: "B0B336FCWC" },
     ]
   },
   {
@@ -1421,7 +1435,8 @@ export const products = [
       servingSize: "1 scoop (7g)",
     },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341211482542190307453504&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fflavored-creatine-monohydrate%3Fvariant%3D63065270747507"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341211482542190307453504&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fflavored-creatine-monohydrate%3Fvariant%3D63065270747507"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GY64CH5F?tag=macrosaver02-20", asin: "B0GY64CH5F" },
     ]
   },
   {
@@ -1434,6 +1449,7 @@ export const products = [
     nutrition: { proteinGrams: 0, calories: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0, creatineGrams: 5, servingSize: "4 capsules" },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fcreatine-monohydrate-veggie-capsules"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0DXRZ51DZ?tag=macrosaver02-20", asin: "B0DXRZ51DZ" },
     ]
   },
   {
@@ -1453,7 +1469,8 @@ export const products = [
       servingSize: "1 packet (5g)",
     },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fhydrate-electrolytes-packets%3Fvariant%3D43350842507464"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fhydrate-electrolytes-packets%3Fvariant%3D43350842507464"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0CT6BVQ2W?tag=macrosaver02-20", asin: "B0CT6BVQ2W" },
     ]
   },
   {
@@ -1466,6 +1483,7 @@ export const products = [
     nutrition: { proteinGrams: 0, calories: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0 },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fdigestive-enzymes"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B08F8YC7C2?tag=macrosaver02-20", asin: "B08F8YC7C2" },
     ]
   },
   {
@@ -1478,6 +1496,7 @@ export const products = [
     nutrition: { proteinGrams: 0, calories: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0 },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fdaily-probiotics"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B08DZ9TL85?tag=macrosaver02-20", asin: "B08DZ9TL85" },
     ]
   },
   {
@@ -1491,6 +1510,7 @@ export const products = [
     nutrition: { proteinGrams: 0, calories: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0, servingSize: "2 capsules" },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fsleep-complex-with-melatonin"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0FMZMCGSL?tag=macrosaver02-20", asin: "B0FMZMCGSL" },
     ]
   },
   {
@@ -1503,6 +1523,7 @@ export const products = [
     nutrition: { proteinGrams: 0, calories: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0 },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fl-theanine-and-caffeine"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B07MQWJYJ3?tag=macrosaver02-20", asin: "B07MQWJYJ3" },
     ]
   },
   {
@@ -1515,6 +1536,7 @@ export const products = [
     nutrition: { proteinGrams: 0, calories: 5, carbsGrams: 0, fatGrams: 0.5, sugarGrams: 0, sodiumMilligrams: 0 },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fgarcinia-cambogia-65-500mg"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B00CKXJ06K?tag=macrosaver02-20", asin: "B00CKXJ06K" },
     ]
   },
   {
@@ -1528,6 +1550,7 @@ export const products = [
     nutrition: { proteinGrams: 0, calories: 15, carbsGrams: 0, fatGrams: 1.5, sugarGrams: 0, sodiumMilligrams: 0, servingSize: "2 softgels" },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fmagnesium-glycinate"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0D2JD6SXV?tag=macrosaver02-20", asin: "B0D2JD6SXV" },
     ]
   },
   {
@@ -1541,6 +1564,7 @@ export const products = [
     nutrition: { proteinGrams: 0, calories: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0, servingSize: "4 capsules" },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Ftriple-magnesium-complex"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GND6KPG6?tag=macrosaver02-20", asin: "B0GND6KPG6" },
     ]
   },
   {
@@ -1553,6 +1577,7 @@ export const products = [
     nutrition: { proteinGrams: 0, calories: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0 },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Forganic-ashwagandha"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0G4XN31BL?tag=macrosaver02-20", asin: "B0G4XN31BL" },
     ]
   },
   {
@@ -1565,6 +1590,7 @@ export const products = [
     nutrition: { proteinGrams: 0, calories: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0 },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fwww.sportsresearch.com%2Fproducts%2Fvitamin-d3-k2-5000-iu%3Fv%3D64727020667251"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B07255MPRN?tag=macrosaver02-20", asin: "B07255MPRN" },
     ]
   },
   {
@@ -1578,6 +1604,7 @@ export const products = [
     nutrition: { proteinGrams: 0, calories: 60, fatGrams: 6 },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fmct-oil-powder"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B06XRKBD7X?tag=macrosaver02-20", asin: "B06XRKBD7X" },
     ]
   },
   {
@@ -1617,6 +1644,7 @@ export const products = [
     nutrition: { proteinGrams: 0 },
     offers: [
       { retailer: "Sports Research", inStock: false, url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fjump-rope" },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B08VWGGV7Q?tag=macrosaver02-20", asin: "B08VWGGV7Q" },
     ]
   },
   {
@@ -2409,7 +2437,7 @@ export const products = [
     name: "Electrolytes Powder Packets, Sugar Free Hydration Sticks - Lemon Lime (20 Sticks)",
     brand: "Sooergy",
     category: "electrolytes",
-    image: "/products/placeholder.png",
+    image: "/products/sooergy-electrolytes-lemon-lime.webp",
     servings: 20,
     nutrition: {
       calories: 0,
@@ -3373,7 +3401,7 @@ export const products = [
     name: "Electrolytes Powder Packets, Sugar Free Hydration Sticks - Cherry Pomegranate (20 Sticks)",
     brand: "Sooergy",
     category: "electrolytes",
-    image: "/products/placeholder.png",
+    image: "/products/sooergy-electrolytes-cherry-pomegranate.webp",
     servings: 20,
     nutrition: { calories: 0, proteinGrams: 0, sugarGrams: 0, servingSize: "1 stick pack" },
     nutritionNote: "Sodium, potassium, and other electrolyte mineral amounts were not independently verified from this product's label.",
@@ -3412,7 +3440,7 @@ export const products = [
     name: "Electrolytes Powder Packets, Sugar Free Hydration Sticks - Orange (20 Sticks)",
     brand: "Sooergy",
     category: "electrolytes",
-    image: "/products/placeholder.png",
+    image: "/products/sooergy-electrolytes-orange.webp",
     servings: 20,
     nutrition: { calories: 0, proteinGrams: 0, sugarGrams: 0, servingSize: "1 stick pack" },
     nutritionNote: "Sodium, potassium, and other electrolyte mineral amounts were not independently verified from this product's label.",
@@ -3438,7 +3466,7 @@ export const products = [
     name: "Electrolytes Powder Packets, Sugar Free Hydration Sticks - Watermelon (20 Sticks)",
     brand: "Sooergy",
     category: "electrolytes",
-    image: "/products/placeholder.png",
+    image: "/products/sooergy-electrolytes-watermelon.webp",
     servings: 20,
     nutrition: { calories: 0, proteinGrams: 0, sugarGrams: 0, servingSize: "1 stick pack" },
     nutritionNote: "Sodium, potassium, and other electrolyte mineral amounts were not independently verified from this product's label.",
@@ -3548,6 +3576,7 @@ export const products = [
     nutritionNote: "Only protein content is confirmed, from the manufacturer's own product description. Calories and other macros for this flavor were not independently verified.",
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534123602095802020723519&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fwhey-protein-isolate-chocolate-peanut-butter%3Fvariant%3D64600175214963"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GN3RDD6Q?tag=macrosaver02-20", asin: "B0GN3RDD6Q" },
     ]
   },
   {
@@ -3560,7 +3589,8 @@ export const products = [
     nutrition: { proteinGrams: 25, calories: 140, fatGrams: 3.5, carbsGrams: 2, sodiumMilligrams: 260 },
     nutritionNote: "Only protein content is confirmed, from the manufacturer's own product description. Calories and other macros for this flavor were not independently verified.",
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534122207128965181052126&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fwhey-protein-isolate-creamy-vanilla%3Fvariant%3D64600140939635"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534122207128965181052126&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fwhey-protein-isolate-creamy-vanilla%3Fvariant%3D64600140939635"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0F8LYHKH3?tag=macrosaver02-20", asin: "B0F8LYHKH3" },
     ]
   },
   {
@@ -3573,7 +3603,8 @@ export const products = [
     nutrition: { proteinGrams: 25, calories: 150 },
     nutritionNote: "Only protein content is confirmed, from the manufacturer's own product description. Calories and other macros for this flavor were not independently verified.",
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341214809195350015084616&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fwhey-protein-isolate-creamy-vanilla%3Fvariant%3D64600140906867"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341214809195350015084616&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fwhey-protein-isolate-creamy-vanilla%3Fvariant%3D64600140906867"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0F8LFDHG6?tag=macrosaver02-20", asin: "B0F8LFDHG6" },
     ]
   },
   {
@@ -3586,7 +3617,8 @@ export const products = [
     nutrition: { proteinGrams: 25 },
     nutritionNote: "Only protein content is confirmed, from the manufacturer's own product description. Calories and other macros for this flavor were not independently verified.",
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341217360869658602846258&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fwhey-protein-isolate-dark-chocolate%3Fvariant%3D64600171315571"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341217360869658602846258&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fwhey-protein-isolate-dark-chocolate%3Fvariant%3D64600171315571"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GN45M65G?tag=macrosaver02-20", asin: "B0GN45M65G" },
     ]
   },
   {
@@ -3599,7 +3631,8 @@ export const products = [
     nutrition: { proteinGrams: 25, calories: 150, fatGrams: 4, carbsGrams: 4, sodiumMilligrams: 250 },
     nutritionNote: "Only protein content is confirmed, from the manufacturer's own product description. Calories and other macros for this flavor were not independently verified.",
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341212470078435524551091&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fwhey-protein-isolate-dutch-chocolate%3Fvariant%3D64600177967475"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341212470078435524551091&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fwhey-protein-isolate-dutch-chocolate%3Fvariant%3D64600177967475"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B08PYB6SY9?tag=macrosaver02-20", asin: "B08PYB6SY9" },
     ]
   },
   {
@@ -3613,6 +3646,7 @@ export const products = [
     nutritionNote: "Only protein content is confirmed, from the manufacturer's own product description. Calories and other macros for this flavor were not independently verified.",
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341212370642422443669510&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fwhey-protein-isolate-fruity-cereal%3Fvariant%3D64600171282803"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GN3RGLSG?tag=macrosaver02-20", asin: "B0GN3RGLSG" },
     ]
   },
   {
@@ -3625,7 +3659,8 @@ export const products = [
     nutrition: { proteinGrams: 25, calories: 150 },
     nutritionNote: "Only protein content is confirmed, from the manufacturer's own product description. Calories and other macros for this flavor were not independently verified.",
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534129181237865121490352&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fwhey-protein-isolate-unflavored%3Fvariant%3D64600171348339"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534129181237865121490352&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fwhey-protein-isolate-unflavored%3Fvariant%3D64600171348339"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GN47PRB6?tag=macrosaver02-20", asin: "B0GN47PRB6" },
     ]
   },
   {
@@ -3637,7 +3672,8 @@ export const products = [
     servings: 60,
     nutrition: { proteinGrams: 0, creatineGrams: 5, calories: 5, carbsGrams: 1, fatGrams: 0, sugarGrams: 0, servingSize: "1 scoop (7g)" },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534121102805156694038874&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fflavored-creatine-monohydrate%3Fvariant%3D63065270780275"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534121102805156694038874&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fflavored-creatine-monohydrate%3Fvariant%3D63065270780275"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GY5X4J1J?tag=macrosaver02-20", asin: "B0GY5X4J1J" },
     ]
   },
   {
@@ -3649,7 +3685,8 @@ export const products = [
     servings: 60,
     nutrition: { proteinGrams: 0, creatineGrams: 5, calories: 5, carbsGrams: 1, fatGrams: 0, sugarGrams: 0, servingSize: "1 scoop (7g)" },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341212752114310560441883&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fflavored-creatine-monohydrate%3Fvariant%3D63065270813043"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341212752114310560441883&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fflavored-creatine-monohydrate%3Fvariant%3D63065270813043"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GY6815T6?tag=macrosaver02-20", asin: "B0GY6815T6" },
     ]
   },
   {
@@ -3661,7 +3698,8 @@ export const products = [
     servings: 16,
     nutrition: { proteinGrams: 0, sodiumMilligrams: 400, calories: 5, carbsGrams: 1, fatGrams: 0, sugarGrams: 0, servingSize: "1 packet (5g)" },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341215745968847731283803&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fhydrate-electrolytes-packets%3Fvariant%3D43350842540232"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341215745968847731283803&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fhydrate-electrolytes-packets%3Fvariant%3D43350842540232"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0CTJ3795P?tag=macrosaver02-20", asin: "B0CTJ3795P" },
     ]
   },
   {
@@ -3673,7 +3711,8 @@ export const products = [
     servings: 16,
     nutrition: { proteinGrams: 0, sodiumMilligrams: 400, calories: 5, carbsGrams: 1, fatGrams: 0, sugarGrams: 0, servingSize: "1 packet (5g)" },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341211936122994773273382&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fhydrate-electrolytes-packets%3Fvariant%3D43350842605768"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341211936122994773273382&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fhydrate-electrolytes-packets%3Fvariant%3D43350842605768"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0CTJ5SQ1Y?tag=macrosaver02-20", asin: "B0CTJ5SQ1Y" },
     ]
   },
   {
@@ -3685,7 +3724,8 @@ export const products = [
     servings: 16,
     nutrition: { proteinGrams: 0, sodiumMilligrams: 400, calories: 5, carbsGrams: 1, fatGrams: 0, sugarGrams: 0, servingSize: "1 packet (5g)" },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534128027826914292874503&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fhydrate-electrolytes-packets%3Fvariant%3D43350842573000"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534128027826914292874503&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fhydrate-electrolytes-packets%3Fvariant%3D43350842573000"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0CTJ2ZXY7?tag=macrosaver02-20", asin: "B0CTJ2ZXY7" },
     ]
   },
   {
@@ -3697,7 +3737,8 @@ export const products = [
     servings: 16,
     nutrition: { proteinGrams: 0, sodiumMilligrams: 400, calories: 5, carbsGrams: 1, fatGrams: 0, sugarGrams: 0, servingSize: "1 packet (5g)" },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534126306244918872035756&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fhydrate-electrolytes-packets%3Fvariant%3D43350842638536"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534126306244918872035756&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fhydrate-electrolytes-packets%3Fvariant%3D43350842638536"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0CTLS64RQ?tag=macrosaver02-20", asin: "B0CTLS64RQ" },
     ]
   },
   {
@@ -3709,7 +3750,8 @@ export const products = [
     servings: 32,
     nutrition: { proteinGrams: 0, sodiumMilligrams: 400, calories: 5, carbsGrams: 1, fatGrams: 0, sugarGrams: 0, servingSize: "1 packet (5g)" },
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534124278079106657004214&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fhydrate-electrolytes-packets%3Fvariant%3D52624700998003", inStock: false }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534124278079106657004214&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fhydrate-electrolytes-packets%3Fvariant%3D52624700998003", inStock: false },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B0DNRHD466?tag=macrosaver02-20", asin: "B0DNRHD466" },
     ]
   },
   {
@@ -3723,7 +3765,8 @@ export const products = [
     nutrition: { proteinGrams: 10, calories: 40, sodiumMilligrams: 55, servingSize: "1 packet (11g)" },
     nutritionNote: "Only protein content is confirmed, from the manufacturer's own product description. Calories and other macros were not independently verified.",
     offers: [
-      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341217363826882851076872&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fcollagen-peptides-hydrolyzed-gelatin-2%3Fvariant%3D42500105568456"  }
+      { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341217363826882851076872&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fcollagen-peptides-hydrolyzed-gelatin-2%3Fvariant%3D42500105568456"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B01MRT45P0?tag=macrosaver02-20", asin: "B01MRT45P0" },
     ]
   },
   {
@@ -3738,6 +3781,7 @@ export const products = [
     nutritionNote: "Only protein content is confirmed, from the manufacturer's own product description. Calories and other macros were not independently verified.",
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.534129705448185880443388&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fmatcha-collagen%3Fvariant%3D42500072308936"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B07TKFK3C5?tag=macrosaver02-20", asin: "B07TKFK3C5" },
     ]
   },
   {
@@ -3752,6 +3796,7 @@ export const products = [
     nutritionNote: "Only protein content is confirmed, from the manufacturer's own product description. Calories and other macros were not independently verified.",
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/link?id=zM7ArY2cJpc&offerid=1663588.5341213458910373057932423&type=2&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fmarine-collagen-peptides-12oz%3Fvariant%3D42644178469064"  },
+      { retailer: "Amazon", url: "https://www.amazon.com/dp/B01M04S6JO?tag=macrosaver02-20", asin: "B01M04S6JO" },
     ]
   },
   {
@@ -3777,20 +3822,20 @@ export const products = [
   },
   {
     id: "274",
-    name: "Creatine for Women - Strawberry Watermelon (9.48 oz)",
+    name: "Creatine for Women - Strawberry Watermelon (10.34 oz)",
     brand: "Clean Nutraceuticals",
     category: "creatine",
-    image: "/products/placeholder.png",
+    image: "/products/clean-nutraceuticals-creatine-women-strawberry-watermelon.webp",
     servings: 30,
     nutrition: {
-      calories: 10,
-      proteinGrams: 0,
+      calories: 15,
+      proteinGrams: 1,
       creatineGrams: 5,
-      carbsGrams: 0,
+      carbsGrams: 1,
       fatGrams: 0,
       sugarGrams: 0,
       sodiumMilligrams: 0,
-      servingSize: "1 scoop (9g)",
+      servingSize: "1 scoop (9.8g)",
     },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0GZT7HJ7G?tag=macrosaver02-20", asin: "B0GZT7HJ7G" },
