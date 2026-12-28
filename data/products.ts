@@ -1520,7 +1520,7 @@ export const products = [
     category: "pre-workout",
     image: "/products/sports-research-l-theanine-and-caffeine.png",
     servings: 60,
-    nutrition: { proteinGrams: 0, calories: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 0 },
+    nutrition: { proteinGrams: 0, calories: 5, fatGrams: 0.5, caffeineMilligrams: 100, servingSize: "1 softgel" },
     offers: [
       { retailer: "Sports Research", url: "https://click.linksynergy.com/deeplink?id=zM7ArY2cJpc&mid=53412&murl=https%3A%2F%2Fstore.sportsresearch.com%2Fproducts%2Fl-theanine-and-caffeine"  },
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B07MQWJYJ3?tag=macrosaver02-20", asin: "B07MQWJYJ3" },
@@ -2442,11 +2442,12 @@ export const products = [
     nutrition: {
       calories: 0,
       proteinGrams: 0,
+      carbsGrams: 0,
+      fatGrams: 0,
       sugarGrams: 0,
-      servingSize: "1 stick pack",
+      sodiumMilligrams: 100,
+      servingSize: "1 stick pack (3.4g)",
     },
-    nutritionNote:
-      "Sodium, potassium, and other electrolyte mineral amounts were not independently verified from this product's label.",
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0F9T3ZH6D?tag=macrosaver02-20", asin: "B0F9T3ZH6D" },
     ]
@@ -2460,11 +2461,14 @@ export const products = [
     servings: 24,
     nutrition: {
       proteinGrams: 0,
+      calories: 20,
+      carbsGrams: 5,
+      fatGrams: 0,
       sugarGrams: 0,
-      servingSize: "1 stick pack",
+      sodiumMilligrams: 500,
+      servingSize: "1 stick pack (13g)",
     },
-    nutritionNote:
-      "Calories, sodium, and other electrolyte mineral amounts were not independently verified from this product's label.",
+    nutritionNote: "Numbers are for Lemon Lime. The bonus Green Grape stick has 4g of carbs.",
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0CVX6YK9K?tag=macrosaver02-20", asin: "B0CVX6YK9K" },
     ]
@@ -3403,8 +3407,7 @@ export const products = [
     category: "electrolytes",
     image: "/products/sooergy-electrolytes-cherry-pomegranate.webp",
     servings: 20,
-    nutrition: { calories: 0, proteinGrams: 0, sugarGrams: 0, servingSize: "1 stick pack" },
-    nutritionNote: "Sodium, potassium, and other electrolyte mineral amounts were not independently verified from this product's label.",
+    nutrition: { calories: 0, proteinGrams: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 100, servingSize: "1 stick pack (3.4g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0F9SSMYQJ?tag=macrosaver02-20", asin: "B0F9SSMYQJ" },
     ]
@@ -3416,8 +3419,7 @@ export const products = [
     category: "electrolytes",
     image: "/products/sooergy-electrolytes-lemon-strawberry.jpg",
     servings: 20,
-    nutrition: { calories: 0, proteinGrams: 0, sugarGrams: 0, servingSize: "1 stick pack" },
-    nutritionNote: "Sodium, potassium, and other electrolyte mineral amounts were not independently verified from this product's label.",
+    nutrition: { calories: 0, proteinGrams: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 100, servingSize: "1 stick pack (3.4g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0F9SVQ64Z?tag=macrosaver02-20", asin: "B0F9SVQ64Z" },
     ]
@@ -3429,8 +3431,7 @@ export const products = [
     category: "electrolytes",
     image: "/products/sooergy-electrolytes-mix-berry.jpg",
     servings: 20,
-    nutrition: { calories: 0, proteinGrams: 0, sugarGrams: 0, servingSize: "1 stick pack" },
-    nutritionNote: "Sodium, potassium, and other electrolyte mineral amounts were not independently verified from this product's label.",
+    nutrition: { calories: 0, proteinGrams: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 100, servingSize: "1 stick pack (3.4g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0F9SPBP2K?tag=macrosaver02-20", asin: "B0F9SPBP2K" },
     ]
@@ -3442,8 +3443,7 @@ export const products = [
     category: "electrolytes",
     image: "/products/sooergy-electrolytes-orange.webp",
     servings: 20,
-    nutrition: { calories: 0, proteinGrams: 0, sugarGrams: 0, servingSize: "1 stick pack" },
-    nutritionNote: "Sodium, potassium, and other electrolyte mineral amounts were not independently verified from this product's label.",
+    nutrition: { calories: 0, proteinGrams: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 100, servingSize: "1 stick pack (3.4g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0F9SYF96P?tag=macrosaver02-20", asin: "B0F9SYF96P" },
     ]
@@ -3455,8 +3455,7 @@ export const products = [
     category: "electrolytes",
     image: "/products/sooergy-electrolytes-tropical-punch.jpg",
     servings: 20,
-    nutrition: { calories: 0, proteinGrams: 0, sugarGrams: 0, servingSize: "1 stick pack" },
-    nutritionNote: "Sodium, potassium, and other electrolyte mineral amounts were not independently verified from this product's label.",
+    nutrition: { calories: 0, proteinGrams: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 100, servingSize: "1 stick pack (3.4g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0F9SVTM8K?tag=macrosaver02-20", asin: "B0F9SVTM8K" },
     ]
@@ -3468,8 +3467,7 @@ export const products = [
     category: "electrolytes",
     image: "/products/sooergy-electrolytes-watermelon.webp",
     servings: 20,
-    nutrition: { calories: 0, proteinGrams: 0, sugarGrams: 0, servingSize: "1 stick pack" },
-    nutritionNote: "Sodium, potassium, and other electrolyte mineral amounts were not independently verified from this product's label.",
+    nutrition: { calories: 0, proteinGrams: 0, carbsGrams: 0, fatGrams: 0, sugarGrams: 0, sodiumMilligrams: 100, servingSize: "1 stick pack (3.4g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0F9SXVCJN?tag=macrosaver02-20", asin: "B0F9SXVCJN" },
     ]
@@ -3877,8 +3875,8 @@ export const products = [
     image: "/products/kaged-original-pre-workout-berry-blast.jpg",
     servings: 20,
     nutritionNote:
-      "Protein and fat are not listed on the supplement facts panel and are recorded as 0g. Caffeine: 274mg per serving.",
-    nutrition: { proteinGrams: 0, calories: 15, carbsGrams: 1, sodiumMilligrams: 80, servingSize: "1 scoop (28.7g)" },
+      "Protein and fat are not listed on the supplement facts panel and are recorded as 0g.",
+    nutrition: { proteinGrams: 0, calories: 15, carbsGrams: 1, caffeineMilligrams: 274, sodiumMilligrams: 80, servingSize: "1 scoop (28.7g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B07FXTPGH8?tag=macrosaver02-20", asin: "B07FXTPGH8" },
     ]
@@ -3891,8 +3889,8 @@ export const products = [
     image: "/products/kaged-original-pre-workout-bombsicle.jpg",
     servings: 20,
     nutritionNote:
-      "Protein and fat are not listed on the supplement facts panel and are recorded as 0g. Caffeine: 274mg per serving.",
-    nutrition: { proteinGrams: 0, calories: 15, carbsGrams: 1, sodiumMilligrams: 41, servingSize: "1 scoop (28.1g)" },
+      "Protein and fat are not listed on the supplement facts panel and are recorded as 0g.",
+    nutrition: { proteinGrams: 0, calories: 15, carbsGrams: 1, caffeineMilligrams: 274, sodiumMilligrams: 41, servingSize: "1 scoop (28.1g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0FGKSR4X3?tag=macrosaver02-20", asin: "B0FGKSR4X3" },
     ]
@@ -3905,8 +3903,8 @@ export const products = [
     image: "/products/kaged-original-pre-workout-fruit-punch.jpg",
     servings: 20,
     nutritionNote:
-      "Protein and fat are not listed on the supplement facts panel and are recorded as 0g. Caffeine: 274mg per serving.",
-    nutrition: { proteinGrams: 0, calories: 15, carbsGrams: 1, sodiumMilligrams: 80, servingSize: "1 scoop (28.4g)" },
+      "Protein and fat are not listed on the supplement facts panel and are recorded as 0g.",
+    nutrition: { proteinGrams: 0, calories: 15, carbsGrams: 1, caffeineMilligrams: 274, sodiumMilligrams: 80, servingSize: "1 scoop (28.4g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0C7YBHCM9?tag=macrosaver02-20", asin: "B0C7YBHCM9" },
     ]
@@ -3933,8 +3931,8 @@ export const products = [
     image: "/products/kaged-original-pre-workout-krisp-apple.jpg",
     servings: 20,
     nutritionNote:
-      "Protein and fat are not listed on the supplement facts panel and are recorded as 0g. Caffeine: 274mg per serving.",
-    nutrition: { proteinGrams: 0, calories: 15, carbsGrams: 1, sodiumMilligrams: 68, servingSize: "1 scoop (28.2g)" },
+      "Protein and fat are not listed on the supplement facts panel and are recorded as 0g.",
+    nutrition: { proteinGrams: 0, calories: 15, carbsGrams: 1, caffeineMilligrams: 274, sodiumMilligrams: 68, servingSize: "1 scoop (28.2g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B01N0V6C0J?tag=macrosaver02-20", asin: "B01N0V6C0J" },
     ]
@@ -3947,8 +3945,8 @@ export const products = [
     image: "/products/kaged-original-pre-workout-pink-lemonade.jpg",
     servings: 20,
     nutritionNote:
-      "Protein and fat are not listed on the supplement facts panel and are recorded as 0g. Caffeine: 274mg per serving.",
-    nutrition: { proteinGrams: 0, calories: 15, carbsGrams: 1, sodiumMilligrams: 41, servingSize: "1 scoop (28.1g)" },
+      "Protein and fat are not listed on the supplement facts panel and are recorded as 0g.",
+    nutrition: { proteinGrams: 0, calories: 15, carbsGrams: 1, caffeineMilligrams: 274, sodiumMilligrams: 41, servingSize: "1 scoop (28.1g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B083LKMBNJ?tag=macrosaver02-20", asin: "B083LKMBNJ" },
     ]
@@ -3961,8 +3959,8 @@ export const products = [
     image: "/products/kaged-original-pre-workout-strawberry-lemonade.jpg",
     servings: 20,
     nutritionNote:
-      "Protein and fat are not listed on the supplement facts panel and are recorded as 0g. Caffeine: 274mg per serving.",
-    nutrition: { proteinGrams: 0, calories: 15, carbsGrams: 1, sodiumMilligrams: 41, servingSize: "1 scoop (28.1g)" },
+      "Protein and fat are not listed on the supplement facts panel and are recorded as 0g.",
+    nutrition: { proteinGrams: 0, calories: 15, carbsGrams: 1, caffeineMilligrams: 274, sodiumMilligrams: 41, servingSize: "1 scoop (28.1g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B0FTJCJLZR?tag=macrosaver02-20", asin: "B0FTJCJLZR" },
     ]
@@ -3975,8 +3973,8 @@ export const products = [
     image: "/products/kaged-original-pre-workout-orange-crush.jpg",
     servings: 20,
     nutritionNote:
-      "Protein and fat are not listed on the supplement facts panel and are recorded as 0g. Caffeine: 274mg per serving.",
-    nutrition: { proteinGrams: 0, calories: 15, carbsGrams: 1, sodiumMilligrams: 72, servingSize: "1 scoop (28.3g)" },
+      "Protein and fat are not listed on the supplement facts panel and are recorded as 0g.",
+    nutrition: { proteinGrams: 0, calories: 15, carbsGrams: 1, caffeineMilligrams: 274, sodiumMilligrams: 72, servingSize: "1 scoop (28.3g)" },
     offers: [
       { retailer: "Amazon", url: "https://www.amazon.com/dp/B07G3WXQS4?tag=macrosaver02-20", asin: "B07G3WXQS4" },
     ]

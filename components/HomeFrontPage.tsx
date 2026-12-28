@@ -45,7 +45,7 @@ const waffles = RECIPES.find((r) => r.slug === "protein-waffles");
 const quickAnswers = GUIDES.flatMap((guide, index) =>
   guide.faqs
     .filter((faq) => !PRICE_TALK.test(faq.question))
-    .slice(0, index < 2 ? 2 : 1)
+    .slice(0, index === 0 ? 2 : 1)
     .map((faq) => ({ guide, question: faq.question }))
 );
 const rankings = [...BEST_VALUE_ARTICLES, ...BRAND_COMPARISON_ARTICLES]
