@@ -168,7 +168,7 @@ export default function Champions({
                       .filter((key) => APPROVAL_BADGES[key])
                       .map((key) => (
                         <div key={key} className="relative h-5 w-24 drop-shadow-md">
-                          <Image src={APPROVAL_BADGES[key]} alt={`${key} community endorsement badge`} fill className="object-contain" />
+                          <Image src={APPROVAL_BADGES[key]} alt={`${key} community endorsement badge`} fill sizes="96px" className="object-contain" />
                         </div>
                       ))}
                   </div>

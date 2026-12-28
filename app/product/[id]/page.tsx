@@ -286,7 +286,7 @@ export default async function ProductPage({
                   .filter((key) => APPROVAL_BADGES[key])
                   .map((key) => (
                     <div key={key} className="relative h-7 w-32">
-                      <Image src={APPROVAL_BADGES[key]} alt={`${key} approved`} fill className="object-contain" />
+                      <Image src={APPROVAL_BADGES[key]} alt={`${key} approved`} fill sizes="128px" className="object-contain" />
                     </div>
                   ))}
                 {product.approvedBy

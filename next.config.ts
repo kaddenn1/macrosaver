@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { deviceSizes, imageSizes } from "./lib/static-image-paths.mjs";
 
 const isDevelopment = process.env.NODE_ENV === "development";
 // utt.impactcdn.com / *.impactradius-event.com serve and report on the
@@ -20,7 +21,10 @@ const contentSecurityPolicy = [
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   images: {
-    formats: ["image/avif", "image/webp"],
+    loader: "custom",
+    loaderFile: "./lib/static-image-loader.mjs",
+    deviceSizes,
+    imageSizes,
   },
   async redirects() {
     return [
