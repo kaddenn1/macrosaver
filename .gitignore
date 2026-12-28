@@ -53,3 +53,6 @@ next-env.d.ts
 # scratch space for dropping input files (price scrape CSVs, etc.)
 /scratch/
 /scratch-done/
+
+# Build-generated responsive WebP assets; regenerate via npm run prepare:images.
+/public/static-images-v1/
